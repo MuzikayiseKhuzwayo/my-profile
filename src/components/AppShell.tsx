@@ -488,7 +488,25 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       </dialog>
 
       <main className="mainCanvas" data-slot="main">
-        <div className="mainInner">{children}</div>
+        <div className="mainInner">
+          {children}
+          <footer className="siteFooter" data-slot="site-footer">
+            <span className="siteFooterCopy tabularNum">
+              © 2026 {profileInfo.fullName} · Cape Town
+            </span>
+            <nav className="siteFooterNav" aria-label="Legal and policy links">
+              <Link href="/privacy" className="siteFooterLink">
+                Privacy Policy
+              </Link>
+              <Link href="/terms" className="siteFooterLink">
+                Terms of Service
+              </Link>
+              <a href="mailto:khuzwayomuzikayise@gmail.com" className="siteFooterLink">
+                Contact
+              </a>
+            </nav>
+          </footer>
+        </div>
       </main>
     </div>
   );
