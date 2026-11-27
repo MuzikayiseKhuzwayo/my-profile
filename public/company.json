@@ -1,0 +1,25 @@
+{
+  "version": "2026-11-27",
+  "type": "Person",
+  "name": "Muzikayise Wiston Khuzwayo",
+  "alternate_name": "Muzi Khuzwayo",
+  "location": "Cape Town, South Africa",
+  "canonical_url": "https://muzikhuzwayo.xyz",
+  "roles": [
+    { "title": "Founder & Chief Executive Officer", "organisation": "Techfusion Automata (Pty) Ltd", "url": "https://techfusion-ventures.xyz" },
+    { "title": "Founder", "organisation": "Dubstrata", "url": "https://dubstrata.com" }
+  ],
+  "divisions": [
+    { "name": "TechFusion Alchemy", "url": "https://techfusion-alchemy.xyz" }
+  ],
+  "profiles": [
+    "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+    "https://github.com/MuzikayiseKhuzwayo",
+    "https://www.youtube.com/@MuziKhuzwayoSystems",
+    "https://x.com/3mk4y_"
+  ],
+  "machine_readable": {
+    "llms_txt": "https://muzikhuzwayo.xyz/llms.txt",
+    "sitemap_xml": "https://muzikhuzwayo.xyz/sitemap.xml"
+  }
+}
