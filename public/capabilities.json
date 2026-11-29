@@ -1,0 +1,99 @@
+{
+  "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-capabilities-v1.json",
+  "version": "2026-11-29",
+  "provider": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
+  "canonical_url": "https://muzikhuzwayo.xyz/projects",
+  "domains": [
+    {
+      "id": "ai-agents-and-automation",
+      "name": "AI Agents & Autonomous Systems",
+      "description": "Persona-driven browser testing, multi-agent risk desks, local Gemma OS experiments, and B2B workflow automation.",
+      "open_source_projects": [
+        {
+          "name": "Simulacra UAT",
+          "demo_url": "https://muzikhuzwayo.xyz/simulacra-uat",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester",
+          "stack": ["Python", "Playwright", "Agent Loops", "UX Scoring"]
+        },
+        {
+          "name": "Strata",
+          "demo_url": "https://muzikhuzwayo.xyz/strata",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/dubstrata-investigation",
+          "stack": ["Python", "FastAPI", "Dubstrata MCP", "Causal Graphs", "SSE"]
+        },
+        {
+          "name": "Agentic OS (AOS)",
+          "demo_url": "https://muzikhuzwayo.xyz/aos",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/gemma4good",
+          "stack": ["Python", "FastAPI", "Gemma", "Vector Search", "Generative UI"]
+        }
+      ],
+      "commercial_delivery_vehicle": "https://techfusion-alchemy.xyz"
+    },
+    {
+      "id": "markets-and-quant",
+      "name": "Quantitative Systems & Causal Market Data",
+      "description": "Point-in-time prediction-market backtesting, on-chain trade indexing, market regime detection, and causal narrative feeds.",
+      "open_source_projects": [
+        {
+          "name": "5-Minute BTC Harness",
+          "demo_url": "https://muzikhuzwayo.xyz/dubstrata-btc-harness",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/prediction-market-analysis",
+          "stack": ["Python", "Polymarket CLOB", "Kalshi API", "Parquet", "WebSockets"]
+        },
+        {
+          "name": "Meta-Marker",
+          "demo_url": "https://muzikhuzwayo.xyz/meta-marker",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/meta-marker",
+          "stack": ["Python", "FastAPI", "MetaTrader 5", "SQLite", "Charts"]
+        },
+        {
+          "name": "PolyData v2",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/poly_data",
+          "stack": ["Python", "Envio HyperSync", "Polygon", "CLOB API"]
+        }
+      ],
+      "commercial_platforms": [
+        "https://dubstrata.com",
+        "https://paper.dubstrata.com",
+        "https://quantix-ai.app"
+      ]
+    },
+    {
+      "id": "developer-and-revenue-tooling",
+      "name": "Developer & Revenue Operations Tooling",
+      "description": "Self-hosted Laravel CRM modules, automated media pipelines, proposal teleprompters, and local B2B discovery tools.",
+      "open_source_projects": [
+        {
+          "name": "Aura Partner Research",
+          "demo_url": "https://muzikhuzwayo.xyz/aura-partner-research",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/aura-research",
+          "stack": ["React", "FastAPI", "Gemini API", "IMAP/SMTP"]
+        },
+        {
+          "name": "Media Magic (Mina)",
+          "demo_url": "https://muzikhuzwayo.xyz/media-magic",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/mina-ai",
+          "stack": ["Python", "FFmpeg", "FastAPI", "Async Queues"]
+        },
+        {
+          "name": "ProposalFlow",
+          "demo_url": "https://muzikhuzwayo.xyz/proposal-flow",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/upwork-proposal-gen",
+          "stack": ["TypeScript", "React", "LLM Extraction"]
+        },
+        {
+          "name": "Alchemy CRM",
+          "demo_url": "https://muzikhuzwayo.xyz/alchemy-crm",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/crm",
+          "stack": ["PHP 8.2+", "Laravel", "Livewire", "REST API"]
+        },
+        {
+          "name": "Cold Outbound Skills",
+          "repo_url": "https://github.com/MuzikayiseKhuzwayo/coldoutboundskills",
+          "stack": ["Claude Code", "YAML", "Prospeo", "Google Maps"]
+        }
+      ]
+    }
+  ]
+}

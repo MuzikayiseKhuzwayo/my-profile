@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "simulacra-uat.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "simulacra-uat.html",
+    slug: "simulacra-uat",
+    name: "Simulacra UAT",
+    description:
+      "Persona-driven Playwright browser testing agents built by Muzi Khuzwayo to explore web apps, surface UX friction, and score usability before release.",
+    applicationCategory: "DeveloperApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester",
   });
 }

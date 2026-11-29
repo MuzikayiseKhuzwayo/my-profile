@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "aura-partner-research.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "aura-partner-research.html",
+    slug: "aura-partner-research",
+    name: "Aura Partner Research",
+    description:
+      "Local GitHub developer discovery and IMAP outreach draft cockpit powered by Gemini and FastAPI built by Muzi Khuzwayo.",
+    applicationCategory: "BusinessApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/aura-research",
   });
 }

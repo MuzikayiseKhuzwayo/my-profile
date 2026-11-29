@@ -29,6 +29,16 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+  async redirects() {
+    return [
+      { source: "/5-minute-btc", destination: "/dubstrata-btc-harness", permanent: true },
+      { source: "/dubstrata-5m-btc-harness", destination: "/dubstrata-btc-harness", permanent: true },
+      { source: "/agentic-os", destination: "/aos", permanent: true },
+      { source: "/aura-research", destination: "/aura-partner-research", permanent: true },
+      { source: "/laravel-crm", destination: "/alchemy-crm", permanent: true },
+      { source: "/proposalflow", destination: "/proposal-flow", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

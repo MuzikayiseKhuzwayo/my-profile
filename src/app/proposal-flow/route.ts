@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "proposal-flow.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "proposal-flow.html",
+    slug: "proposal-flow",
+    name: "ProposalFlow",
+    description:
+      "Client brief extraction, structured proposal drafting, and built-in paced video teleprompter built by Muzi Khuzwayo.",
+    applicationCategory: "BusinessApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/upwork-proposal-gen",
   });
 }

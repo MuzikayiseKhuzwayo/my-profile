@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "dubstrata-btc-harness.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "dubstrata-btc-harness.html",
+    slug: "dubstrata-btc-harness",
+    name: "5-Minute BTC Harness",
+    description:
+      "Zero-lookahead trading and backtesting engine for 5-minute Bitcoin contracts on Polymarket and Kalshi built by Muzi Khuzwayo.",
+    applicationCategory: "FinanceApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/prediction-market-analysis",
   });
 }

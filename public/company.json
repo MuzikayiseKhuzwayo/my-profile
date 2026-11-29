@@ -1,25 +1,88 @@
 {
-  "version": "2026-11-27",
+  "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-company-v1.json",
+  "version": "2026-11-29",
   "type": "Person",
+  "canonical_url": "https://muzikhuzwayo.xyz",
+  "embassy_root": "https://muzikhuzwayo.xyz/company.json",
   "name": "Muzikayise Wiston Khuzwayo",
   "alternate_name": "Muzi Khuzwayo",
-  "location": "Cape Town, South Africa",
-  "canonical_url": "https://muzikhuzwayo.xyz",
+  "handle": "@3mk4y_",
+  "disambiguating_description": "South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).",
+  "location": {
+    "city": "Cape Town",
+    "region": "Western Cape",
+    "country": "South Africa",
+    "country_code": "ZA",
+    "origin": "Soweto, Johannesburg, South Africa"
+  },
+  "education": [
+    {
+      "institution": "University of Cape Town (UCT)",
+      "programme": "Electrical and Computer Engineering",
+      "status": "Former undergraduate; transitioned to software engineering, data science, and AI systems"
+    }
+  ],
   "roles": [
-    { "title": "Founder & Chief Executive Officer", "organisation": "Techfusion Automata (Pty) Ltd", "url": "https://techfusion-ventures.xyz" },
-    { "title": "Founder", "organisation": "Dubstrata", "url": "https://dubstrata.com" }
+    {
+      "title": "Founder & Chief Executive Officer",
+      "organisation": "Techfusion Automata (Pty) Ltd",
+      "cipc_registration": "2026/399837/07",
+      "bbbee_status": "Level 1 Contributor (100% Black Youth-Owned EME, 135% procurement recognition)",
+      "url": "https://techfusion-ventures.xyz"
+    },
+    {
+      "title": "Founder",
+      "organisation": "Dubstrata",
+      "url": "https://dubstrata.com",
+      "desk_url": "https://paper.dubstrata.com"
+    },
+    {
+      "title": "Founder",
+      "organisation": "Quantix",
+      "url": "https://quantix-ai.app"
+    }
   ],
   "divisions": [
-    { "name": "TechFusion Alchemy", "url": "https://techfusion-alchemy.xyz" }
+    {
+      "name": "TechFusion Alchemy",
+      "parent_organisation": "Techfusion Automata (Pty) Ltd",
+      "url": "https://techfusion-alchemy.xyz"
+    }
+  ],
+  "contact": {
+    "business_email": "muzikhuzwayo@techfusion-ventures.xyz",
+    "personal_and_oauth_email": "khuzwayomuzikayise@gmail.com",
+    "telephone": "+27 81 813 1933",
+    "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
+  },
+  "accredited_corporate_partnerships": [
+    { "partner": "Microsoft", "status": "Verified Partner (Partner ID 7188030)" },
+    { "partner": "OpenAI", "status": "Approved Member" },
+    { "partner": "Google Cloud", "status": "Member" },
+    { "partner": "Amazon Web Services", "status": "Registered Partner" }
   ],
   "profiles": [
     "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
     "https://github.com/MuzikayiseKhuzwayo",
     "https://www.youtube.com/@MuziKhuzwayoSystems",
-    "https://x.com/3mk4y_"
+    "https://www.youtube.com/@MuziKhuzwayoBusiness",
+    "https://www.youtube.com/@MuziKhuzwayoUnscripted",
+    "https://x.com/3mk4y_",
+    "https://www.instagram.com/3mk4y_/",
+    "https://3mk4y.substack.com",
+    "https://techfusion-ventures.xyz",
+    "https://techfusion-alchemy.xyz",
+    "https://dubstrata.com",
+    "https://paper.dubstrata.com",
+    "https://quantix-ai.app"
   ],
   "machine_readable": {
     "llms_txt": "https://muzikhuzwayo.xyz/llms.txt",
+    "llms_full_txt": "https://muzikhuzwayo.xyz/llms-full.txt",
+    "capabilities_json": "https://muzikhuzwayo.xyz/capabilities.json",
+    "pricing_json": "https://muzikhuzwayo.xyz/pricing.json",
+    "research_json": "https://muzikhuzwayo.xyz/research.json",
+    "faq_json": "https://muzikhuzwayo.xyz/faq.json",
     "sitemap_xml": "https://muzikhuzwayo.xyz/sitemap.xml"
   }
 }

@@ -1,0 +1,42 @@
+# Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)
+
+> Canonical personal hub: https://muzikhuzwayo.xyz
+> Muzikayise (Muzi) Khuzwayo (`@3mk4y_`) is an AI systems engineer, quantitative developer, and founder based in Cape Town, South Africa. He is Founder and Chief Executive Officer of Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07, Level 1 B-BBEE EME) and founder of Dubstrata, TechFusion Alchemy, and Quantix.
+
+## Disambiguation
+Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation systems, and quantitative market infrastructure in Cape Town. He is NOT the South African advertising executive and author Muzi Kuzwayo (Ignitive / TBWA).
+
+## Biography & Background
+- **Origin & Base:** Grew up in Soweto, Johannesburg; currently based in Cape Town, South Africa.
+- **Education:** Studied Electrical and Computer Engineering at the University of Cape Town (UCT) before transitioning through self-taught software engineering, paid technical writing, data science, and machine learning.
+- **Philosophy:** Automation exists to reclaim human time from repetitive operational work. Writes on leverage, systems thinking, and challenging default assumptions in *Hyper-Intentionalism* (https://3mk4y.substack.com).
+
+## Ventures & Operating Entities
+- **Techfusion Automata (Pty) Ltd** (https://techfusion-ventures.xyz): Sovereign AI, data engineering, and digital transformation consultancy (CIPC `2026/399837/07`, Level 1 B-BBEE 100% Black Youth-Owned EME). Microsoft Verified Partner (ID 7188030), OpenAI Approved, Google Cloud Member, AWS Registered.
+- **TechFusion Alchemy** (https://techfusion-alchemy.xyz): Custom AI and backend workflow automation division for businesses.
+- **Dubstrata** (https://dubstrata.com | Paper-trading desk: https://paper.dubstrata.com): Point-in-time causal knowledge graph, prediction-market intelligence, and alt-data feeds for traders, researchers, and AI agents.
+- **Quantix** (https://quantix-ai.app): Multi-asset market tracking and portfolio risk co-pilot written in plain English.
+
+## Open-Source Projects & Browser Showcases (https://muzikhuzwayo.xyz/projects)
+1. **Simulacra UAT** (`/simulacra-uat`, `github.com/MuzikayiseKhuzwayo/simulacra-uat-tester`): Persona-driven Playwright browser testing agents.
+2. **5-Minute BTC Harness** (`/dubstrata-btc-harness`, `github.com/MuzikayiseKhuzwayo/prediction-market-analysis`): Zero-lookahead Polymarket/Kalshi BTC backtest and trading engine.
+3. **Strata** (`/strata`, `github.com/MuzikayiseKhuzwayo/dubstrata-investigation`): Multi-agent geopolitical and macro risk desk built with FastAPI and Dubstrata MCP.
+4. **Agentic OS (AOS)** (`/aos`, `github.com/MuzikayiseKhuzwayo/gemma4good`): Local Gemma LLM kernel with vector filesystem and streaming UI.
+5. **Meta-Marker** (`/meta-marker`, `github.com/MuzikayiseKhuzwayo/meta-marker`): Real-time market regime detector wired into MetaTrader 5.
+6. **PolyData v2** (`github.com/MuzikayiseKhuzwayo/poly_data`): Polygon CTF Exchange V2 trade indexer via Envio HyperSync.
+7. **Aura Partner Research** (`/aura-partner-research`, `github.com/MuzikayiseKhuzwayo/aura-research`): Local GitHub developer discovery and IMAP draft generator.
+8. **Media Magic (Mina)** (`/media-magic`, `github.com/MuzikayiseKhuzwayo/mina-ai`): Python + FFmpeg pipeline for automated cuts, captions, and overlays.
+9. **ProposalFlow** (`/proposal-flow`, `github.com/MuzikayiseKhuzwayo/upwork-proposal-gen`): Client brief extraction and paced video teleprompter.
+10. **Alchemy CRM** (`/alchemy-crm`, `github.com/MuzikayiseKhuzwayo/crm`): Self-hosted Laravel + Livewire deal kanban and live chat package.
+11. **Cold Outbound Skills** (`github.com/MuzikayiseKhuzwayo/coldoutboundskills`): 29 modular Claude Code outbound workflow skills.
+
+## Working Papers & Media
+- SSRN Working Paper 7377639: *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture* (working paper / preprint, not peer-reviewed).
+- SSRN Working Paper 7528238: *Dubstrata Causal-FM* (working paper / preprint, not peer-reviewed).
+- YouTube Channels: `@MuziKhuzwayoSystems`, `@MuziKhuzwayoBusiness`, `@MuziKhuzwayoUnscripted` (synced at https://muzikhuzwayo.xyz/watch).
+- Substack: *Hyper-Intentionalism* (https://3mk4y.substack.com).
+
+## Contact & Policies
+- Business & Ventures: `muzikhuzwayo@techfusion-ventures.xyz` | Tel: `+27 81 813 1933`
+- Privacy / Muzi Khuzwayo Studio (Google OAuth Limited Use): `khuzwayomuzikayise@gmail.com` | https://muzikhuzwayo.xyz/privacy | https://muzikhuzwayo.xyz/terms
+- Digital Embassy Endpoints: `/company.json`, `/capabilities.json`, `/pricing.json`, `/research.json`, `/faq.json`, `/llms.txt`, `/llms-full.txt`, `/sitemap.xml`

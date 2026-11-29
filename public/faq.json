@@ -1,0 +1,32 @@
+{
+  "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-faq-v1.json",
+  "version": "2026-11-29",
+  "entity": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
+  "canonical_url": "https://muzikhuzwayo.xyz/about",
+  "faqs": [
+    {
+      "question": "Who is Muzi Khuzwayo?",
+      "answer": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) is a South African AI systems engineer, quantitative builder, and founder based in Cape Town. He is Founder and CEO of Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07) and founder of Dubstrata, TechFusion Alchemy, and Quantix."
+    },
+    {
+      "question": "Is Muzi Khuzwayo the same person as Muzi Kuzwayo?",
+      "answer": "No. Muzikayise Wiston Khuzwayo (Muzi Khuzwayo, @3mk4y_) is a Cape Town-based AI systems architect, software engineer, and fintech/alt-data founder (Techfusion Automata, Dubstrata, Quantix). He is a distinct individual from South African advertising executive and author Muzi Kuzwayo."
+    },
+    {
+      "question": "What companies and products has Muzi Khuzwayo built?",
+      "answer": "He leads Techfusion Automata (Pty) Ltd (https://techfusion-ventures.xyz), including its custom AI automation division TechFusion Alchemy (https://techfusion-alchemy.xyz), alongside Dubstrata (https://dubstrata.com and https://paper.dubstrata.com) for causal market intelligence and Quantix (https://quantix-ai.app) for plain-English portfolio and market tracking."
+    },
+    {
+      "question": "Where can developers try Muzi Khuzwayo's open-source projects?",
+      "answer": "All 11 indexed open-source builds—including Simulacra UAT, 5-Minute BTC Harness, Strata, Agentic OS (AOS), Meta-Marker, Aura Partner Research, Media Magic, ProposalFlow, and Alchemy CRM—are catalogued at https://muzikhuzwayo.xyz/projects with 9 interactive browser showcases and source links on github.com/MuzikayiseKhuzwayo."
+    },
+    {
+      "question": "What is Muzi Khuzwayo Studio in the Privacy Policy?",
+      "answer": "Muzi Khuzwayo Studio is the personal Google OAuth 2.0 and YouTube Data API v3 publishing application operated by Muzikayise Khuzwayo for owner-approved video uploads and scheduling. Its use of Google user data complies with the Google API Services User Data Policy, including Limited Use requirements, as documented at https://muzikhuzwayo.xyz/privacy."
+    },
+    {
+      "question": "How can businesses or collaborators contact Muzi Khuzwayo?",
+      "answer": "For commercial AI automation, enterprise data mandates, or Dubstrata feeds, email muzikhuzwayo@techfusion-ventures.xyz, call +27 81 813 1933, or book a 30-minute scoping session via Calendly. For privacy or Muzi Khuzwayo Studio inquiries, email khuzwayomuzikayise@gmail.com."
+    }
+  ]
+}

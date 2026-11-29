@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "aos.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "aos.html",
+    slug: "aos",
+    name: "Agentic OS (AOS)",
+    description:
+      "Experimental local LLM operating system powered by Gemma, vector semantic file search, and streaming generative UI built by Muzi Khuzwayo.",
+    applicationCategory: "DeveloperApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/gemma4good",
   });
 }

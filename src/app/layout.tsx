@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description:
       'What I am building, coding, filming, and writing out of Cape Town.',
     type: 'website',
-    locale: 'en_US',
+    locale: 'en_ZA',
   },
   twitter: {
     card: 'summary_large_image',
@@ -44,28 +44,108 @@ export const metadata: Metadata = {
   },
 };
 
-const personJsonLd = {
+const entityGraphJsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  '@id': 'https://muzikhuzwayo.xyz/#person',
-  name: 'Muzikayise Wiston Khuzwayo',
-  alternateName: 'Muzi Khuzwayo',
-  url: 'https://muzikhuzwayo.xyz',
-  homeLocation: { '@type': 'Place', name: 'Cape Town, South Africa' },
-  jobTitle: 'Founder & Chief Executive Officer',
-  worksFor: {
-    '@type': 'Organization',
-    name: 'Techfusion Automata (Pty) Ltd',
-    url: 'https://techfusion-ventures.xyz',
-  },
-  sameAs: [
-    'https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/',
-    'https://github.com/MuzikayiseKhuzwayo',
-    'https://www.youtube.com/@MuziKhuzwayoSystems',
-    'https://x.com/3mk4y_',
-    'https://techfusion-ventures.xyz',
-    'https://techfusion-alchemy.xyz',
-    'https://dubstrata.com',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://muzikhuzwayo.xyz/#website',
+      url: 'https://muzikhuzwayo.xyz',
+      name: 'Muzi Khuzwayo — Builder, Systems & AI',
+      inLanguage: 'en-ZA',
+      publisher: { '@id': 'https://muzikhuzwayo.xyz/#person' },
+    },
+    {
+      '@type': 'Person',
+      '@id': 'https://muzikhuzwayo.xyz/#person',
+      name: 'Muzikayise Wiston Khuzwayo',
+      alternateName: ['Muzi Khuzwayo', '3mk4y'],
+      disambiguatingDescription:
+        'South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).',
+      url: 'https://muzikhuzwayo.xyz',
+      image: 'https://muzikhuzwayo.xyz/ceo_profile_2.jpg',
+      email: 'mailto:muzikhuzwayo@techfusion-ventures.xyz',
+      telephone: '+27-81-813-1933',
+      homeLocation: {
+        '@type': 'Place',
+        name: 'Cape Town, South Africa',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Cape Town',
+          addressRegion: 'Western Cape',
+          addressCountry: 'ZA',
+        },
+      },
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'University of Cape Town',
+        url: 'https://www.uct.ac.za',
+      },
+      jobTitle: 'Founder & Chief Executive Officer',
+      worksFor: { '@id': 'https://techfusion-ventures.xyz/#organization' },
+      founder: [
+        { '@id': 'https://techfusion-ventures.xyz/#organization' },
+        { '@id': 'https://dubstrata.com/#organization' },
+        { '@id': 'https://quantix-ai.app/#organization' },
+      ],
+      knowsAbout: [
+        'AI Agents',
+        'Workflow Automation',
+        'Causal Machine Learning',
+        'Prediction Market Infrastructure',
+        'Point-in-Time Alternative Data',
+        'Quantitative Systems Engineering',
+        'n8n',
+        'FastAPI',
+        'Playwright',
+      ],
+      sameAs: [
+        'https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/',
+        'https://github.com/MuzikayiseKhuzwayo',
+        'https://www.youtube.com/@MuziKhuzwayoSystems',
+        'https://www.youtube.com/@MuziKhuzwayoBusiness',
+        'https://www.youtube.com/@MuziKhuzwayoUnscripted',
+        'https://x.com/3mk4y_',
+        'https://www.instagram.com/3mk4y_/',
+        'https://3mk4y.substack.com',
+        'https://techfusion-ventures.xyz',
+        'https://techfusion-alchemy.xyz',
+        'https://dubstrata.com',
+        'https://paper.dubstrata.com',
+        'https://quantix-ai.app',
+        'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639',
+        'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7528238',
+      ],
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://techfusion-ventures.xyz/#organization',
+      name: 'Techfusion Automata (Pty) Ltd',
+      url: 'https://techfusion-ventures.xyz',
+      identifier: {
+        '@type': 'PropertyValue',
+        propertyID: 'CIPC Registration Number',
+        value: '2026/399837/07',
+      },
+      subOrganization: {
+        '@type': 'Organization',
+        name: 'TechFusion Alchemy',
+        url: 'https://techfusion-alchemy.xyz',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://dubstrata.com/#organization',
+      name: 'Dubstrata',
+      url: 'https://dubstrata.com',
+      sameAs: ['https://paper.dubstrata.com'],
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://quantix-ai.app/#organization',
+      name: 'Quantix',
+      url: 'https://quantix-ai.app',
+    },
   ],
 };
 
@@ -88,7 +168,7 @@ export default function RootLayout({
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(entityGraphJsonLd) }}
         />
       </head>
       <body>

@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "media-magic.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "media-magic.html",
+    slug: "media-magic",
+    name: "Media Magic (Mina)",
+    description:
+      "Programmable Python and FFmpeg pipeline for automated silence cuts, captions, and slide-deck overlays built by Muzi Khuzwayo.",
+    applicationCategory: "MultimediaApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/mina-ai",
   });
 }

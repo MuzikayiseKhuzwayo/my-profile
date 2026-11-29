@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "strata.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "strata.html",
+    slug: "strata",
+    name: "Strata",
+    description:
+      "Multi-agent macro and geopolitical risk desk built by Muzi Khuzwayo using FastAPI, causal graphs, and Dubstrata MCP.",
+    applicationCategory: "DeveloperApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/dubstrata-investigation",
   });
 }

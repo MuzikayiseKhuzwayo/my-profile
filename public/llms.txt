@@ -1,22 +1,28 @@
 # Muzi Khuzwayo
 
-> Muzikayise (Muzi) Khuzwayo is a builder of AI systems and market tools based in Cape Town, South Africa. He is Founder and CEO of Techfusion Automata (Pty) Ltd and founder of Dubstrata. This is his personal site.
+> Muzikayise Wiston Khuzwayo (Muzi Khuzwayo, `@3mk4y_`) is a builder of AI systems and market tools based in Cape Town, South Africa. He is Founder and CEO of Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07) and founder of Dubstrata, TechFusion Alchemy, and Quantix. (Distinct from South African advertising executive and author Muzi Kuzwayo.)
 
 ## Entity summary
 - **Name:** Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)
 - **Location:** Cape Town, South Africa
 - **Role:** Founder & Chief Executive Officer, Techfusion Automata (Pty) Ltd
 - **Canonical website:** https://muzikhuzwayo.xyz
+- **Business contact:** muzikhuzwayo@techfusion-ventures.xyz | +27 81 813 1933
 
 ## Ventures and projects
 - [Techfusion Automata (Pty) Ltd](https://techfusion-ventures.xyz): AI, data engineering and digital transformation consultancy
 - [TechFusion Alchemy](https://techfusion-alchemy.xyz): AI and backend automation division
-- [Dubstrata](https://dubstrata.com): prediction-market intelligence
-- [Ventures](https://muzikhuzwayo.xyz/ventures) and [Projects](https://muzikhuzwayo.xyz/projects)
-- [About](https://muzikhuzwayo.xyz/about)
+- [Dubstrata](https://dubstrata.com) & [Dubstrata Paper Desk](https://paper.dubstrata.com): prediction-market intelligence and causal alt-data
+- [Quantix](https://quantix-ai.app): plain-English market tracking and portfolio risk co-pilot
+- [Ventures](https://muzikhuzwayo.xyz/ventures), [Projects & Live Demos](https://muzikhuzwayo.xyz/projects), [Watch & Read](https://muzikhuzwayo.xyz/watch), and [About](https://muzikhuzwayo.xyz/about)
 
-## Profiles
+## Profiles & media
 - LinkedIn: https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/
 - GitHub: https://github.com/MuzikayiseKhuzwayo
-- YouTube: https://www.youtube.com/@MuziKhuzwayoSystems
-- X: https://x.com/3mk4y_
+- YouTube: https://www.youtube.com/@MuziKhuzwayoSystems | https://www.youtube.com/@MuziKhuzwayoBusiness | https://www.youtube.com/@MuziKhuzwayoUnscripted
+- Substack: https://3mk4y.substack.com
+- X: https://x.com/3mk4y_ | Instagram: https://www.instagram.com/3mk4y_/
+
+## Digital Embassy & full context
+- Full context: https://muzikhuzwayo.xyz/llms-full.txt
+- Structured JSON: `/company.json`, `/capabilities.json`, `/pricing.json`, `/research.json`, `/faq.json`, `/sitemap.xml`

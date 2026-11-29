@@ -1,0 +1,35 @@
+{
+  "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-pricing-v1.json",
+  "version": "2026-11-29",
+  "provider": "Muzikayise Wiston Khuzwayo (via Techfusion Automata (Pty) Ltd)",
+  "canonical_url": "https://muzikhuzwayo.xyz/ventures",
+  "note": "muzikhuzwayo.xyz hosts free open-source tools and interactive demos. Commercial engineering, automation, and market-data mandates are contracted through Muzi Khuzwayo's operating entities.",
+  "engagement_pathways": [
+    {
+      "id": "open-source-and-demos",
+      "name": "Open-Source Repositories & Live Browser Showcases",
+      "price_model": "Free / Open Source (per-repo license on GitHub)",
+      "access_url": "https://muzikhuzwayo.xyz/projects"
+    },
+    {
+      "id": "custom-ai-automation",
+      "name": "Custom AI & Backend Automation (TechFusion Alchemy)",
+      "contracting_entity": "Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07)",
+      "pricing_reference_url": "https://techfusion-alchemy.xyz/pricing.json",
+      "contact_email": "muzikhuzwayo@techfusion-ventures.xyz"
+    },
+    {
+      "id": "enterprise-data-and-tenders",
+      "name": "Enterprise AI, Data Engineering & Public-Sector Advisory (Techfusion Ventures)",
+      "contracting_entity": "Techfusion Automata (Pty) Ltd (Level 1 B-BBEE EME, 135% recognition)",
+      "pricing_reference_url": "https://techfusion-ventures.xyz/pricing.json",
+      "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
+    },
+    {
+      "id": "causal-alt-data",
+      "name": "Causal Market Data & Prediction-Market Intelligence (Dubstrata)",
+      "platform_url": "https://dubstrata.com",
+      "pricing_reference_url": "https://paper.dubstrata.com/pricing.json"
+    }
+  ]
+}

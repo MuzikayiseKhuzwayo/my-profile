@@ -1,0 +1,55 @@
+{
+  "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-research-v1.json",
+  "version": "2026-11-29",
+  "author": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
+  "canonical_url": "https://muzikhuzwayo.xyz/watch",
+  "working_papers_and_publications": [
+    {
+      "id": "ssrn-7377639",
+      "title": "Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture",
+      "type": "Working Paper / Preprint (not peer-reviewed)",
+      "repository": "SSRN",
+      "abstract_id": "7377639",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639"
+    },
+    {
+      "id": "ssrn-7528238",
+      "title": "Dubstrata Causal-FM Working Paper",
+      "type": "Working Paper / Preprint (not peer-reviewed)",
+      "repository": "SSRN",
+      "abstract_id": "7528238",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7528238"
+    }
+  ],
+  "writing_and_media_channels": [
+    {
+      "name": "Hyper-Intentionalism",
+      "format": "Newsletter / Essays",
+      "url": "https://3mk4y.substack.com",
+      "rss_feed": "https://3mk4y.substack.com/feed"
+    },
+    {
+      "name": "Muzi Khuzwayo (Systems)",
+      "format": "YouTube Channel",
+      "handle": "@MuziKhuzwayoSystems",
+      "url": "https://www.youtube.com/@MuziKhuzwayoSystems"
+    },
+    {
+      "name": "Muzi Khuzwayo Business",
+      "format": "YouTube Channel",
+      "handle": "@MuziKhuzwayoBusiness",
+      "url": "https://www.youtube.com/@MuziKhuzwayoBusiness"
+    },
+    {
+      "name": "Muzi Khuzwayo Unscripted",
+      "format": "YouTube Channel",
+      "handle": "@MuziKhuzwayoUnscripted",
+      "url": "https://www.youtube.com/@MuziKhuzwayoUnscripted"
+    }
+  ],
+  "open_source_repositories": {
+    "github_profile": "https://github.com/MuzikayiseKhuzwayo",
+    "catalogue_url": "https://muzikhuzwayo.xyz/projects",
+    "indexed_count": 11
+  }
+}

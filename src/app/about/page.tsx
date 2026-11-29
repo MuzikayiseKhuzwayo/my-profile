@@ -6,12 +6,56 @@ import { profileInfo } from '@/data/profileData';
 export const metadata: Metadata = {
   title: 'About | Muzi Khuzwayo',
   description:
-    'My story from Soweto to Cape Town, learning ML and AI from the ground up, and building Dubstrata.',
+    'My story from Soweto to Cape Town, learning ML and AI from the ground up, and building Dubstrata, Techfusion Automata, and Quantix.',
+};
+
+const ABOUT_FAQS = [
+  {
+    q: 'Who is Muzi Khuzwayo?',
+    a: 'Muzikayise Wiston Khuzwayo (Muzi Khuzwayo, @3mk4y_) is a Cape Town-based South African AI systems engineer, quantitative builder, and Founder & CEO of Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07), alongside Dubstrata, TechFusion Alchemy, and Quantix.',
+  },
+  {
+    q: 'Is Muzi Khuzwayo the same person as Muzi Kuzwayo?',
+    a: 'No. Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) is an AI systems architect and software founder in Cape Town — a distinct individual from South African advertising executive and author Muzi Kuzwayo.',
+  },
+  {
+    q: 'How can businesses or collaborators work with Muzi Khuzwayo?',
+    a: 'For custom AI automation, enterprise data mandates, or Dubstrata causal market feeds, email muzikhuzwayo@techfusion-ventures.xyz or explore active ventures at muzikhuzwayo.xyz/ventures.',
+  },
+];
+
+const aboutJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ProfilePage',
+      '@id': 'https://muzikhuzwayo.xyz/about#profilepage',
+      url: 'https://muzikhuzwayo.xyz/about',
+      name: 'About Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)',
+      mainEntity: { '@id': 'https://muzikhuzwayo.xyz/#person' },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://muzikhuzwayo.xyz/about#faq',
+      mainEntity: ABOUT_FAQS.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+  ],
 };
 
 export default function AboutPage() {
   return (
     <div className="pageStack">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
       <div className="aboutLayout" data-slot="about-layout">
         <div className="aboutPhotoCol">
           <div className="portraitCard">
@@ -96,6 +140,18 @@ export default function AboutPage() {
               headspace to think clearly, create, and reach their actual potential.
             </p>
           </div>
+
+          <section className="storyProse" aria-labelledby="about-faq-heading">
+            <h2 id="about-faq-heading" className="storyHeading">
+              Quick answers
+            </h2>
+            {ABOUT_FAQS.map((item) => (
+              <div key={item.q}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </div>
+            ))}
+          </section>
 
           <div className="aboutFooterActions">
             <a href={`mailto:${profileInfo.email}`} className="primaryActionBtn">

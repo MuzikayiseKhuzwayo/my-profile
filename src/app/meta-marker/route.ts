@@ -1,13 +1,13 @@
-import fs from "fs";
-import path from "path";
+import { serveShowcase } from "@/lib/showcase";
 
 export async function GET() {
-  const filePath = path.join(process.cwd(), "showcases", "meta-marker.html");
-  const html = fs.readFileSync(filePath, "utf-8");
-
-  return new Response(html, {
-    headers: {
-      "Content-Type": "text/html; charset=utf-8",
-    },
+  return serveShowcase({
+    file: "meta-marker.html",
+    slug: "meta-marker",
+    name: "Meta-Marker",
+    description:
+      "Real-time market regime detector and indicator scoring engine wired into MetaTrader 5 built by Muzi Khuzwayo.",
+    applicationCategory: "FinanceApplication",
+    codeRepository: "https://github.com/MuzikayiseKhuzwayo/meta-marker",
   });
 }
