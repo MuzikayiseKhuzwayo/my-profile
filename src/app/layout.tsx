@@ -114,7 +114,7 @@ const entityGraphJsonLd = {
         'https://paper.dubstrata.com',
         'https://quantix-ai.app',
         'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639',
-        'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7528238',
+        'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038',
       ],
     },
     {

@@ -32,7 +32,7 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 
 ## Working Papers & Media
 - SSRN Working Paper 7377639: *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture* (working paper / preprint, not peer-reviewed).
-- SSRN Working Paper 7528238: *Dubstrata Causal-FM* (working paper / preprint, not peer-reviewed).
+- SSRN Working Paper 7539038: *Dubstrata Causal-FM* (working paper / preprint, not peer-reviewed).
 - YouTube Channels: `@MuziKhuzwayoSystems`, `@MuziKhuzwayoBusiness`, `@MuziKhuzwayoUnscripted` (synced at https://muzikhuzwayo.xyz/watch).
 - Substack: *Hyper-Intentionalism* (https://3mk4y.substack.com).
 
