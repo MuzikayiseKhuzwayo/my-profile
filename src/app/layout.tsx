@@ -32,8 +32,15 @@ export const metadata: Metadata = {
     title: 'Muzi Khuzwayo — Builder, Systems & AI',
     description:
       'What I am building, coding, filming, and writing out of Cape Town.',
+    url: 'https://muzikhuzwayo.xyz',
     type: 'website',
     locale: 'en_ZA',
+    images: [
+      {
+        url: 'https://muzikhuzwayo.xyz/ceo_profile_2.jpg',
+        alt: 'Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
@@ -41,6 +48,7 @@ export const metadata: Metadata = {
     description:
       'What I am building, coding, filming, and writing out of Cape Town.',
     creator: '@3mk4y_',
+    images: ['https://muzikhuzwayo.xyz/ceo_profile_2.jpg'],
   },
 };
 
@@ -60,6 +68,8 @@ const entityGraphJsonLd = {
       '@id': 'https://muzikhuzwayo.xyz/#person',
       name: 'Muzikayise Wiston Khuzwayo',
       alternateName: ['Muzi Khuzwayo', '3mk4y'],
+      description:
+        'Founder & CEO of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix. Builds deterministic AI automation, multi-agent systems, and causal market infrastructure in Cape Town.',
       disambiguatingDescription:
         'South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).',
       url: 'https://muzikhuzwayo.xyz',
@@ -91,13 +101,18 @@ const entityGraphJsonLd = {
       knowsAbout: [
         'AI Agents',
         'Workflow Automation',
+        'B2B Workflow Automation',
+        'Deterministic Dead-Letter Queues',
         'Causal Machine Learning',
         'Prediction Market Infrastructure',
         'Point-in-Time Alternative Data',
         'Quantitative Systems Engineering',
         'n8n',
         'FastAPI',
+        'Next.js',
         'Playwright',
+        'MetaTrader 5',
+        'PostgreSQL',
       ],
       sameAs: [
         'https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/',
@@ -129,6 +144,7 @@ const entityGraphJsonLd = {
       },
       subOrganization: {
         '@type': 'Organization',
+        '@id': 'https://techfusion-alchemy.xyz/#organization',
         name: 'TechFusion Alchemy',
         url: 'https://techfusion-alchemy.xyz',
       },
@@ -139,6 +155,14 @@ const entityGraphJsonLd = {
       name: 'Dubstrata',
       url: 'https://dubstrata.com',
       sameAs: ['https://paper.dubstrata.com'],
+    },
+    {
+      '@type': 'WebApplication',
+      '@id': 'https://paper.dubstrata.com/#app',
+      name: 'Dubstrata Paper Desk',
+      url: 'https://paper.dubstrata.com',
+      applicationCategory: 'FinanceApplication',
+      isPartOf: { '@id': 'https://dubstrata.com/#organization' },
     },
     {
       '@type': 'Organization',

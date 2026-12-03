@@ -3,10 +3,11 @@ import type { MetadataRoute } from "next";
 const BASE_URL = "https://muzikhuzwayo.xyz";
 
 const ROUTES: { path: string; priority: number; lastModified: string }[] = [
-  { path: "", priority: 1, lastModified: "2026-11-29" },
-  { path: "/about", priority: 0.9, lastModified: "2026-11-29" },
+  { path: "", priority: 1, lastModified: "2026-12-03" },
+  { path: "/about", priority: 0.9, lastModified: "2026-12-03" },
+  { path: "/research", priority: 0.85, lastModified: "2026-12-03" },
   { path: "/projects", priority: 0.8, lastModified: "2026-11-29" },
-  { path: "/ventures", priority: 0.8, lastModified: "2026-11-27" },
+  { path: "/ventures", priority: 0.8, lastModified: "2026-12-03" },
   { path: "/watch", priority: 0.7, lastModified: "2026-11-27" },
   { path: "/simulacra-uat", priority: 0.7, lastModified: "2026-11-29" },
   { path: "/dubstrata-btc-harness", priority: 0.7, lastModified: "2026-11-29" },

@@ -19,8 +19,20 @@ const ABOUT_FAQS = [
     a: 'No. Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) is an AI systems architect and software founder in Cape Town — a distinct individual from South African advertising executive and author Muzi Kuzwayo.',
   },
   {
+    q: 'What companies and products has Muzi Khuzwayo built?',
+    a: 'He leads Techfusion Automata (Pty) Ltd (techfusion-ventures.xyz), including its custom AI automation division TechFusion Alchemy (techfusion-alchemy.xyz), alongside Dubstrata (dubstrata.com and paper.dubstrata.com) for causal market intelligence and Quantix (quantix-ai.app) for plain-English portfolio and market tracking.',
+  },
+  {
+    q: 'Where can developers try Muzi Khuzwayo’s open-source projects?',
+    a: 'All 11 indexed open-source builds — including Simulacra UAT, 5-Minute BTC Harness, Strata, Agentic OS (AOS), Meta-Marker, Aura Partner Research, Media Magic, ProposalFlow, and Alchemy CRM — are catalogued at muzikhuzwayo.xyz/projects with 9 interactive browser showcases and source links on github.com/MuzikayiseKhuzwayo.',
+  },
+  {
+    q: 'What is Muzi Khuzwayo Studio in the Privacy Policy?',
+    a: 'Muzi Khuzwayo Studio is the personal Google OAuth 2.0 and YouTube Data API v3 publishing application operated by Muzikayise Khuzwayo for owner-approved video uploads and scheduling, adhering to the Google API Services User Data Policy Limited Use requirements documented at muzikhuzwayo.xyz/privacy.',
+  },
+  {
     q: 'How can businesses or collaborators work with Muzi Khuzwayo?',
-    a: 'For custom AI automation, enterprise data mandates, or Dubstrata causal market feeds, email muzikhuzwayo@techfusion-ventures.xyz or explore active ventures at muzikhuzwayo.xyz/ventures.',
+    a: 'For custom AI automation, enterprise data mandates, or Dubstrata causal market feeds, email muzikhuzwayo@techfusion-ventures.xyz, call +27 81 813 1933, or explore active ventures at muzikhuzwayo.xyz/ventures.',
   },
 ];
 

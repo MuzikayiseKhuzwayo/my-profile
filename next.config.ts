@@ -31,6 +31,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.muzikhuzwayo.xyz" }],
+        destination: "https://muzikhuzwayo.xyz/:path*",
+        permanent: true,
+      },
       { source: "/5-minute-btc", destination: "/dubstrata-btc-harness", permanent: true },
       { source: "/dubstrata-5m-btc-harness", destination: "/dubstrata-btc-harness", permanent: true },
       { source: "/agentic-os", destination: "/aos", permanent: true },

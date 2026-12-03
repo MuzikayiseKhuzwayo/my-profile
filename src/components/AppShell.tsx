@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
+  BookOpen,
   Briefcase,
   FolderGit2,
   Github,
@@ -41,6 +42,7 @@ const NAV_ITEMS = [
   { href: '/', label: 'Home', Icon: Home },
   { href: '/ventures', label: 'Ventures', Icon: Briefcase },
   { href: '/projects', label: 'Projects', Icon: FolderGit2, count: projectsList.length },
+  { href: '/research', label: 'Research', Icon: BookOpen },
   { href: '/watch', label: 'Watch & Read', Icon: Play },
   { href: '/about', label: 'About', Icon: User },
 ];

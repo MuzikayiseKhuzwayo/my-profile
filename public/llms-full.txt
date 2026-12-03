@@ -30,7 +30,7 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 10. **Alchemy CRM** (`/alchemy-crm`, `github.com/MuzikayiseKhuzwayo/crm`): Self-hosted Laravel + Livewire deal kanban and live chat package.
 11. **Cold Outbound Skills** (`github.com/MuzikayiseKhuzwayo/coldoutboundskills`): 29 modular Claude Code outbound workflow skills.
 
-## Working Papers & Media
+## Working Papers & Media (https://muzikhuzwayo.xyz/research)
 - SSRN Working Paper 7377639: *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture* (working paper / preprint, not peer-reviewed).
 - SSRN Working Paper 7539038: *Dubstrata Causal-FM* (working paper / preprint, not peer-reviewed).
 - YouTube Channels: `@MuziKhuzwayoSystems`, `@MuziKhuzwayoBusiness`, `@MuziKhuzwayoUnscripted` (synced at https://muzikhuzwayo.xyz/watch).

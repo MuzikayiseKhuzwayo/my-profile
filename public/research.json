@@ -1,8 +1,8 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-11-29",
+  "version": "2026-12-03",
   "author": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
-  "canonical_url": "https://muzikhuzwayo.xyz/watch",
+  "canonical_url": "https://muzikhuzwayo.xyz/research",
   "working_papers_and_publications": [
     {
       "id": "ssrn-7377639",
