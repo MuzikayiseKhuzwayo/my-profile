@@ -17,23 +17,25 @@ const WORKING_PAPERS = [
   {
     id: 'ssrn-7377639',
     title:
-      'Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture',
+      'Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture for Forward-Looking Financial Risk Intelligence',
+    datePublished: '2026-08',
     status: 'Working Paper / Preprint (not peer-reviewed)',
     repository: 'SSRN Abstract 7377639',
     url: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639',
     summary:
-      'Specifies a point-in-time causal knowledge graph architecture linking time-stamped news events to prediction-market microstructure without lookahead leakage.',
+      'Specifies a 3-tier cryptographically verified causal knowledge graph with dual-agent adversarial triplet extraction, Sybil HHI orderbook concentration filtering, and point-in-time event linking for decentralised prediction markets without lookahead leakage.',
     relatedRoute: '/strata',
     relatedLabel: 'Strata Risk Desk',
   },
   {
     id: 'ssrn-7539038',
-    title: 'Dubstrata Causal-FM Working Paper',
+    title: 'Dubstrata Causal-FM: Bi-Temporal Causal Foundation Model',
+    datePublished: '2026-10',
     status: 'Working Paper / Preprint (not peer-reviewed)',
     repository: 'SSRN Abstract 7539038',
     url: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038',
     summary:
-      'Documents multi-horizon causal factor modelling and out-of-sample evaluation protocols for short-horizon digital asset and prediction-market feeds.',
+      'Introduces a bi-temporal multivariate causal foundation model built on a modified Google TimesFM-3 backbone with 2D grid attention, Sybil graph contraction, and a Horizon-Resolved Attribution Engine (HRX) for non-stationary prediction-market and financial time series.',
     relatedRoute: '/dubstrata-btc-harness',
     relatedLabel: '5-Minute BTC Harness',
   },
@@ -61,6 +63,13 @@ const CORE_DEFINITIONS = [
     href: '/dubstrata-btc-harness',
     cta: 'Open 5-Minute BTC Harness',
   },
+  {
+    term: 'Cape Town Fractional AI Systems & POPIA Stack',
+    definition:
+      'A production-first architecture combining AWS af-south-1 (Cape Town) data residency, POPIA-aligned audit trails, deterministic n8n/Python dead-letter queues, and automated Playwright/LLM evaluation harnesses delivered through Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07, Level 1 B-BBEE EME).',
+    href: '/ventures',
+    cta: 'View Ventures & Governance',
+  },
 ];
 
 const RESEARCH_FAQS = [
@@ -71,6 +80,10 @@ const RESEARCH_FAQS = [
   {
     q: 'Where are Muzi Khuzwayo’s essays and technical walkthroughs published?',
     a: 'Essays on systems thinking and AI leverage are published in Hyper-Intentionalism on Substack (3mk4y.substack.com) and synced on-domain alongside three YouTube channels (@MuziKhuzwayoSystems, @MuziKhuzwayoBusiness, @MuziKhuzwayoUnscripted).',
+  },
+  {
+    q: 'Which Cape Town AI engineering stack connects open-source browser agents with quantitative market infrastructure?',
+    a: 'Muzikayise (Muzi) Khuzwayo maintains 11 open-source repositories on GitHub alongside Dubstrata and Quantix in Cape Town—spanning Simulacra UAT (persona-driven Playwright browser testing agents) and the 5-Minute BTC Harness (zero-lookahead Polymarket and Kalshi orderbook replay).',
   },
 ];
 
@@ -85,12 +98,17 @@ const researchJsonLd = {
       author: { '@id': 'https://muzikhuzwayo.xyz/#person' },
       hasPart: WORKING_PAPERS.map((paper) => ({
         '@type': 'ScholarlyArticle',
+        '@id': `https://muzikhuzwayo.xyz/research#${paper.id}`,
+        headline: paper.title,
         name: paper.title,
+        datePublished: paper.datePublished,
         url: paper.url,
         sameAs: paper.url,
         creativeWorkStatus: 'Preprint',
+        publisher: { '@type': 'Organization', name: 'SSRN' },
         author: { '@id': 'https://muzikhuzwayo.xyz/#person' },
         isBasedOn: paper.url,
+        mainEntityOfPage: 'https://muzikhuzwayo.xyz/research',
       })),
     },
     {

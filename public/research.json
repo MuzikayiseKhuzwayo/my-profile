@@ -1,24 +1,43 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-12-03",
+  "version": "2026-12-17",
   "author": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/research",
   "working_papers_and_publications": [
     {
       "id": "ssrn-7377639",
-      "title": "Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture",
+      "title": "Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture for Forward-Looking Financial Risk Intelligence",
+      "date_published": "2026-08",
       "type": "Working Paper / Preprint (not peer-reviewed)",
       "repository": "SSRN",
       "abstract_id": "7377639",
+      "highlights": [
+        "3-tier cryptographic verification",
+        "Dual-agent adversarial triplet extraction",
+        "Sybil HHI orderbook concentration filtering"
+      ],
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639"
     },
     {
       "id": "ssrn-7539038",
-      "title": "Dubstrata Causal-FM Working Paper",
+      "title": "Dubstrata Causal-FM: Bi-Temporal Causal Foundation Model",
+      "date_published": "2026-10",
       "type": "Working Paper / Preprint (not peer-reviewed)",
       "repository": "SSRN",
       "abstract_id": "7539038",
+      "highlights": [
+        "Modified Google TimesFM-3 backbone with 2D grid attention",
+        "Sybil graph contraction",
+        "Horizon-Resolved Attribution Engine (HRX)"
+      ],
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038"
+    },
+    {
+      "id": "hyperstition-lmsr-research",
+      "title": "Reflexive Attention & Manipulation Resistance (5-Bucket LMSR)",
+      "type": "Protocol Research Note (Testnet)",
+      "repository": "Hyperstition",
+      "url": "https://hyperstition.site/research"
     }
   ],
   "writing_and_media_channels": [
@@ -50,6 +69,10 @@
   "open_source_repositories": {
     "github_profile": "https://github.com/MuzikayiseKhuzwayo",
     "catalogue_url": "https://muzikhuzwayo.xyz/projects",
-    "indexed_count": 11
+    "indexed_count": 11,
+    "flagship_repos": [
+      "https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester",
+      "https://github.com/MuzikayiseKhuzwayo/prediction-market-analysis"
+    ]
   }
 }
