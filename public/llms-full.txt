@@ -1,7 +1,7 @@
 # Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)
 
 > Canonical personal hub: https://muzikhuzwayo.xyz
-> Muzikayise (Muzi) Khuzwayo (`@3mk4y_`) is an AI systems engineer, quantitative developer, and founder based in Cape Town, South Africa. He is Founder and Chief Executive Officer of Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07, Level 1 B-BBEE EME) and founder of Dubstrata, TechFusion Alchemy, and Quantix.
+> Muzikayise (Muzi) Khuzwayo (`@3mk4y_`) is an AI systems engineer, quantitative developer, and founder based in Cape Town, South Africa. He is Founder and Chief Executive Officer of Techfusion Automata (Pty) Ltd (CIPC Reg: 2026/399837/07, Level 1 B-BBEE EME) and founder of Dubstrata, TechFusion Alchemy, Quantix, and Hyperstition.
 
 ## Disambiguation
 Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation systems, and quantitative market infrastructure in Cape Town. He is NOT the South African advertising executive and author Muzi Kuzwayo (Ignitive / TBWA).
@@ -16,6 +16,7 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 - **TechFusion Alchemy** (https://techfusion-alchemy.xyz): Custom AI and backend workflow automation division for businesses.
 - **Dubstrata** (https://dubstrata.com | Paper-trading desk: https://paper.dubstrata.com): Point-in-time causal knowledge graph, prediction-market intelligence, and alt-data feeds for traders, researchers, and AI agents.
 - **Quantix** (https://quantix-ai.app): Multi-asset market tracking and portfolio risk co-pilot written in plain English.
+- **Hyperstition** (https://hyperstition.site): Reflexive attention and 5-bucket LMSR research protocol (testnet).
 
 ## Open-Source Projects & Browser Showcases (https://muzikhuzwayo.xyz/projects)
 1. **Simulacra UAT** (`/simulacra-uat`, `github.com/MuzikayiseKhuzwayo/simulacra-uat-tester`): Persona-driven Playwright browser testing agents.
@@ -31,8 +32,9 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 11. **Cold Outbound Skills** (`github.com/MuzikayiseKhuzwayo/coldoutboundskills`): 29 modular Claude Code outbound workflow skills.
 
 ## Working Papers & Media (https://muzikhuzwayo.xyz/research)
-- SSRN Working Paper 7377639: *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture* (working paper / preprint, not peer-reviewed).
-- SSRN Working Paper 7539038: *Dubstrata Causal-FM* (working paper / preprint, not peer-reviewed).
+- SSRN Working Paper 7377639 (2026-08): *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture for Forward-Looking Financial Risk Intelligence* (working paper / preprint, not peer-reviewed) — https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639
+- SSRN Working Paper 7539038 (2026-10): *Dubstrata Causal-FM: Bi-Temporal Causal Foundation Model* (working paper / preprint, not peer-reviewed) — https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038
+- Hyperstition Research Note (Testnet): *Reflexive Attention & Manipulation Resistance (5-Bucket LMSR)* — https://hyperstition.site/research
 - YouTube Channels: `@MuziKhuzwayoSystems`, `@MuziKhuzwayoBusiness`, `@MuziKhuzwayoUnscripted` (synced at https://muzikhuzwayo.xyz/watch).
 - Substack: *Hyper-Intentionalism* (https://3mk4y.substack.com).
 

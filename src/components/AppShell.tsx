@@ -496,7 +496,19 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             <span className="siteFooterCopy tabularNum">
               © 2026 {profileInfo.fullName} · Cape Town
             </span>
-            <nav className="siteFooterNav" aria-label="Legal and policy links">
+            <nav className="siteFooterNav" aria-label="Site navigation and policy links">
+              <Link href="/ventures" className="siteFooterLink">
+                Ventures
+              </Link>
+              <Link href="/projects" className="siteFooterLink">
+                Projects
+              </Link>
+              <Link href="/research" className="siteFooterLink">
+                Research
+              </Link>
+              <Link href="/about" className="siteFooterLink">
+                About
+              </Link>
               <Link href="/privacy" className="siteFooterLink">
                 Privacy Policy
               </Link>
@@ -505,6 +517,56 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
               <a href="mailto:khuzwayomuzikayise@gmail.com" className="siteFooterLink">
                 Contact
+              </a>
+            </nav>
+            <nav className="siteFooterNav" aria-label="Ecosystem properties">
+              <a
+                href="https://techfusion-ventures.xyz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                Techfusion Ventures
+              </a>
+              <a
+                href="https://techfusion-alchemy.xyz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                TechFusion Alchemy
+              </a>
+              <a
+                href="https://dubstrata.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                Dubstrata
+              </a>
+              <a
+                href="https://paper.dubstrata.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                Dubstrata Paper Desk
+              </a>
+              <a
+                href="https://quantix-ai.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                Quantix
+              </a>
+              <a
+                href="https://hyperstition.site"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="siteFooterLink"
+              >
+                Hyperstition
               </a>
             </nav>
           </footer>

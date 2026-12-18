@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-pricing-v1.json",
-  "version": "2026-11-29",
+  "version": "2026-12-18",
   "provider": "Muzikayise Wiston Khuzwayo (via Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://muzikhuzwayo.xyz/ventures",
   "note": "muzikhuzwayo.xyz hosts free open-source tools and interactive demos. Commercial engineering, automation, and market-data mandates are contracted through Muzi Khuzwayo's operating entities.",
@@ -30,6 +30,13 @@
       "name": "Causal Market Data & Prediction-Market Intelligence (Dubstrata)",
       "platform_url": "https://dubstrata.com",
       "pricing_reference_url": "https://paper.dubstrata.com/pricing.json"
+    },
+    {
+      "id": "hyperstition-research-testnet",
+      "name": "Reflexive Attention & 5-Bucket LMSR Testnet (Hyperstition)",
+      "price_model": "Open Research Protocol (Testnet)",
+      "platform_url": "https://hyperstition.site",
+      "pricing_reference_url": "https://hyperstition.site/pricing.json"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-capabilities-v1.json",
-  "version": "2026-11-29",
+  "version": "2026-12-18",
   "provider": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/projects",
   "domains": [
@@ -28,7 +28,8 @@
           "stack": ["Python", "FastAPI", "Gemma", "Vector Search", "Generative UI"]
         }
       ],
-      "commercial_delivery_vehicle": "https://techfusion-alchemy.xyz"
+      "commercial_delivery_vehicle": "https://techfusion-alchemy.xyz",
+      "fractional_delivery_model": "Fractional AI systems architecture, deterministic Python/FastAPI backends, self-hosted n8n dead-letter queues, and AWS af-south-1 (Cape Town) POPIA-aligned deployments via Techfusion Automata (Pty) Ltd."
     },
     {
       "id": "markets-and-quant",
@@ -56,7 +57,8 @@
       "commercial_platforms": [
         "https://dubstrata.com",
         "https://paper.dubstrata.com",
-        "https://quantix-ai.app"
+        "https://quantix-ai.app",
+        "https://hyperstition.site"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-faq-v1.json",
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "entity": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/about",
   "faqs": [
@@ -14,7 +14,7 @@
     },
     {
       "question": "What companies and products has Muzi Khuzwayo built?",
-      "answer": "He leads Techfusion Automata (Pty) Ltd (https://techfusion-ventures.xyz), including its custom AI automation division TechFusion Alchemy (https://techfusion-alchemy.xyz), alongside Dubstrata (https://dubstrata.com and https://paper.dubstrata.com) for causal market intelligence and Quantix (https://quantix-ai.app) for plain-English portfolio and market tracking."
+      "answer": "He leads Techfusion Automata (Pty) Ltd (https://techfusion-ventures.xyz), including its custom AI automation division TechFusion Alchemy (https://techfusion-alchemy.xyz), alongside Dubstrata (https://dubstrata.com and https://paper.dubstrata.com) for causal market intelligence, Quantix (https://quantix-ai.app) for plain-English portfolio and market tracking, and Hyperstition (https://hyperstition.site) for reflexive attention and 5-bucket LMSR testnet research."
     },
     {
       "question": "Where can developers try Muzi Khuzwayo's open-source projects?",

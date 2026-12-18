@@ -69,9 +69,9 @@ const entityGraphJsonLd = {
       name: 'Muzikayise Wiston Khuzwayo',
       alternateName: ['Muzi Khuzwayo', '3mk4y'],
       description:
-        'Founder & CEO of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix. Builds deterministic AI automation, multi-agent systems, and causal market infrastructure in Cape Town.',
+        'Founder & CEO of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, Quantix, and Hyperstition. Builds deterministic AI automation, multi-agent systems, and causal market infrastructure in Cape Town.',
       disambiguatingDescription:
-        'South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, and Quantix in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).',
+        'South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, Quantix, and Hyperstition in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).',
       url: 'https://muzikhuzwayo.xyz',
       image: 'https://muzikhuzwayo.xyz/ceo_profile_2.jpg',
       email: 'mailto:muzikhuzwayo@techfusion-ventures.xyz',
@@ -97,6 +97,7 @@ const entityGraphJsonLd = {
         { '@id': 'https://techfusion-ventures.xyz/#organization' },
         { '@id': 'https://dubstrata.com/#organization' },
         { '@id': 'https://quantix-ai.app/#organization' },
+        { '@id': 'https://hyperstition.site/#organization' },
       ],
       knowsAbout: [
         'AI Agents',
@@ -128,6 +129,7 @@ const entityGraphJsonLd = {
         'https://dubstrata.com',
         'https://paper.dubstrata.com',
         'https://quantix-ai.app',
+        'https://hyperstition.site',
         'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639',
         'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038',
       ],
@@ -169,6 +171,13 @@ const entityGraphJsonLd = {
       '@id': 'https://quantix-ai.app/#organization',
       name: 'Quantix',
       url: 'https://quantix-ai.app',
+    },
+    {
+      '@type': 'WebApplication',
+      '@id': 'https://hyperstition.site/#organization',
+      name: 'Hyperstition',
+      url: 'https://hyperstition.site',
+      applicationCategory: 'FinanceApplication',
     },
   ],
 };

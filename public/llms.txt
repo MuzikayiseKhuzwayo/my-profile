@@ -1,6 +1,6 @@
 # Muzi Khuzwayo
 
-> Muzikayise Wiston Khuzwayo (Muzi Khuzwayo, `@3mk4y_`) is a builder of AI systems and market tools based in Cape Town, South Africa. He is Founder and CEO of Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07) and founder of Dubstrata, TechFusion Alchemy, and Quantix. (Distinct from South African advertising executive and author Muzi Kuzwayo.)
+> Muzikayise Wiston Khuzwayo (Muzi Khuzwayo, `@3mk4y_`) is a builder of AI systems and market tools based in Cape Town, South Africa. He is Founder and CEO of Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07) and founder of Dubstrata, TechFusion Alchemy, Quantix, and Hyperstition. (Distinct from South African advertising executive and author Muzi Kuzwayo.)
 
 ## Entity summary
 - **Name:** Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)
@@ -14,10 +14,11 @@
 - [TechFusion Alchemy](https://techfusion-alchemy.xyz): AI and backend automation division
 - [Dubstrata](https://dubstrata.com) & [Dubstrata Paper Desk](https://paper.dubstrata.com): prediction-market intelligence and causal alt-data
 - [Quantix](https://quantix-ai.app): plain-English market tracking and portfolio risk co-pilot
+- [Hyperstition](https://hyperstition.site): Reflexive attention & 5-bucket LMSR research protocol (testnet)
 - [Ventures](https://muzikhuzwayo.xyz/ventures), [Projects & Live Demos](https://muzikhuzwayo.xyz/projects), [Research & Working Papers](https://muzikhuzwayo.xyz/research), [Watch & Read](https://muzikhuzwayo.xyz/watch), and [About](https://muzikhuzwayo.xyz/about)
 - [Simulacra UAT](https://muzikhuzwayo.xyz/simulacra-uat): Open-source persona-driven Playwright browser testing agents (https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester)
 - [5-Minute BTC Harness](https://muzikhuzwayo.xyz/dubstrata-btc-harness): Open-source zero-lookahead Polymarket & Kalshi replay harness
-- [SSRN Preprints 7377639 & 7539038](https://muzikhuzwayo.xyz/research): Working papers / preprints (not peer-reviewed) on causal knowledge graphs and Causal-FM
+- [SSRN Preprints 7377639 & 7539038](https://muzikhuzwayo.xyz/research): Working papers / preprints (not peer-reviewed) on causal knowledge graphs (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639) and Dubstrata Causal-FM (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038)
 
 ## Profiles & media
 - LinkedIn: https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/
