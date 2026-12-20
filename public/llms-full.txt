@@ -8,13 +8,13 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 
 ## Biography & Background
 - **Origin & Base:** Grew up in Soweto, Johannesburg; currently based in Cape Town, South Africa.
-- **Education:** Studied Electrical and Computer Engineering at the University of Cape Town (UCT) before transitioning through self-taught software engineering, paid technical writing, data science, and machine learning.
+- **Education:** Former undergraduate in Electrical and Computer Engineering at the University of Cape Town (UCT) before transitioning through self-taught software engineering, paid technical writing, data science, and machine learning.
 - **Philosophy:** Automation exists to reclaim human time from repetitive operational work. Writes on leverage, systems thinking, and challenging default assumptions in *Hyper-Intentionalism* (https://3mk4y.substack.com).
 
 ## Ventures & Operating Entities
 - **Techfusion Automata (Pty) Ltd** (https://techfusion-ventures.xyz): Sovereign AI, data engineering, and digital transformation consultancy (CIPC `2026/399837/07`, Level 1 B-BBEE 100% Black Youth-Owned EME). Microsoft Verified Partner (ID 7188030), OpenAI Approved, Google Cloud Member, AWS Registered.
 - **TechFusion Alchemy** (https://techfusion-alchemy.xyz): Custom AI and backend workflow automation division for businesses.
-- **Dubstrata** (https://dubstrata.com | Paper-trading desk: https://paper.dubstrata.com): Point-in-time causal knowledge graph, prediction-market intelligence, and alt-data feeds for traders, researchers, and AI agents.
+- **Dubstrata** (https://dubstrata.com | CIPC `2026/563173/07` | Paper-trading desk: https://paper.dubstrata.com): Point-in-time causal knowledge graph, prediction-market intelligence, and alt-data feeds for traders, researchers, and AI agents.
 - **Quantix** (https://quantix-ai.app): Multi-asset market tracking and portfolio risk co-pilot written in plain English.
 - **Hyperstition** (https://hyperstition.site): Reflexive attention and 5-bucket LMSR research protocol (testnet).
 
@@ -31,7 +31,9 @@ Muzikayise Wiston Khuzwayo (Muzi Khuzwayo) builds AI agents, workflow automation
 10. **Alchemy CRM** (`/alchemy-crm`, `github.com/MuzikayiseKhuzwayo/crm`): Self-hosted Laravel + Livewire deal kanban and live chat package.
 11. **Cold Outbound Skills** (`github.com/MuzikayiseKhuzwayo/coldoutboundskills`): 29 modular Claude Code outbound workflow skills.
 
-## Working Papers & Media (https://muzikhuzwayo.xyz/research)
+## Working Papers, Pillar Specifications & Media (https://muzikhuzwayo.xyz/research)
+- Point-in-Time Causal Alt-Data & Zero-Lookahead Harnesses (https://muzikhuzwayo.xyz/research/point-in-time-causal-alt-data): Technical specification of bitemporal `effective_ts` vs `ingestion_ts` ingestion, Sybil HHI filtering, sequential Polymarket/Kalshi replay, and Cape Town open-source agent + quant infrastructure.
+- Fractional AI Systems Advisory (https://muzikhuzwayo.xyz/advisory): Fixed-phase ZAR scoping, self-hosted n8n + Python FastAPI replacements for Zapier/Make, and AWS `af-south-1` POPIA-aligned delivery via Techfusion Automata (Pty) Ltd (CIPC `2026/399837/07`, Level 1 B-BBEE 100% Black Youth-Owned EME, 135% recognition, Microsoft Verified Partner `7188030`).
 - SSRN Working Paper 7377639 (2026-08): *Dubstrata: A Cryptographically Verified Causal Knowledge Graph and Decentralised Prediction Market Microstructure Architecture for Forward-Looking Financial Risk Intelligence* (working paper / preprint, not peer-reviewed) — https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639
 - SSRN Working Paper 7539038 (2026-10): *Dubstrata Causal-FM: Bi-Temporal Causal Foundation Model* (working paper / preprint, not peer-reviewed) — https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038
 - Hyperstition Research Note (Testnet): *Reflexive Attention & Manipulation Resistance (5-Bucket LMSR)* — https://hyperstition.site/research

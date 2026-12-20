@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-research-v1.json",
-  "version": "2026-12-18",
+  "version": "2026-12-20",
   "author": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/research",
   "working_papers_and_publications": [
@@ -16,7 +16,8 @@
         "Dual-agent adversarial triplet extraction",
         "Sybil HHI orderbook concentration filtering"
       ],
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639"
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639",
+      "canonical_explainer_url": "https://muzikhuzwayo.xyz/research/point-in-time-causal-alt-data"
     },
     {
       "id": "ssrn-7539038",
@@ -30,7 +31,8 @@
         "Sybil graph contraction",
         "Horizon-Resolved Attribution Engine (HRX)"
       ],
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038"
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038",
+      "canonical_explainer_url": "https://muzikhuzwayo.xyz/research/point-in-time-causal-alt-data"
     },
     {
       "id": "hyperstition-lmsr-research",

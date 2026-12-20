@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import {
   BookOpen,
   Briefcase,
+  Compass,
   FolderGit2,
   Github,
   Home,
@@ -41,6 +42,7 @@ const THEME_OPTIONS: { value: ColorScheme; label: string; Icon: typeof Sun }[] =
 const NAV_ITEMS = [
   { href: '/', label: 'Home', Icon: Home },
   { href: '/ventures', label: 'Ventures', Icon: Briefcase },
+  { href: '/advisory', label: 'Advisory', Icon: Compass },
   { href: '/projects', label: 'Projects', Icon: FolderGit2, count: projectsList.length },
   { href: '/research', label: 'Research', Icon: BookOpen },
   { href: '/watch', label: 'Watch & Read', Icon: Play },
@@ -286,7 +288,10 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
         <nav className="sidebarNavList" data-slot="nav" aria-label="Primary navigation">
           {NAV_ITEMS.map(({ href, label, Icon, count }) => {
-            const isActive = pathname === href;
+            const isActive =
+              href === '/'
+                ? pathname === '/'
+                : pathname === href || pathname.startsWith(`${href}/`);
             return (
               <Link
                 key={href}
@@ -422,7 +427,10 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
           <nav className="sidebarNavList" aria-label="Mobile navigation">
             {NAV_ITEMS.map(({ href, label, Icon, count }) => {
-              const isActive = pathname === href;
+              const isActive =
+              href === '/'
+                ? pathname === '/'
+                : pathname === href || pathname.startsWith(`${href}/`);
               return (
                 <Link
                   key={href}
@@ -499,6 +507,9 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             <nav className="siteFooterNav" aria-label="Site navigation and policy links">
               <Link href="/ventures" className="siteFooterLink">
                 Ventures
+              </Link>
+              <Link href="/advisory" className="siteFooterLink">
+                Advisory
               </Link>
               <Link href="/projects" className="siteFooterLink">
                 Projects

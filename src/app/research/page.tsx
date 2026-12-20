@@ -46,8 +46,8 @@ const CORE_DEFINITIONS = [
     term: 'Point-in-Time Causal Alt-Data',
     definition:
       'Point-in-time causal alt-data is structured event telemetry where every news item, entity link, and market signal is stamped with its exact ingestion timestamp so quantitative backtests and AI agents never leak future outcomes into historical decisions.',
-    href: 'https://dubstrata.com',
-    cta: 'Explore Dubstrata',
+    href: '/research/point-in-time-causal-alt-data',
+    cta: 'Read Full Architecture Spec',
   },
   {
     term: 'Persona-Driven Browser UAT',
@@ -67,8 +67,8 @@ const CORE_DEFINITIONS = [
     term: 'Cape Town Fractional AI Systems & POPIA Stack',
     definition:
       'A production-first architecture combining AWS af-south-1 (Cape Town) data residency, POPIA-aligned audit trails, deterministic n8n/Python dead-letter queues, and automated Playwright/LLM evaluation harnesses delivered through Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07, Level 1 B-BBEE EME).',
-    href: '/ventures',
-    cta: 'View Ventures & Governance',
+    href: '/advisory',
+    cta: 'View Fractional Advisory',
   },
 ];
 

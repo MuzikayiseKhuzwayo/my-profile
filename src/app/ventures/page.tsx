@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowUpRight, Mail } from 'lucide-react';
 import { venturesList, profileInfo } from '@/data/profileData';
 
@@ -164,10 +165,16 @@ export default function VenturesPage() {
             custom AI workflows built through TechFusion Alchemy.
           </p>
         </div>
-        <a href={`mailto:${profileInfo.email}`} className="primaryActionBtn">
-          <Mail size={16} strokeWidth={1.5} aria-hidden="true" />
-          <span>Send me an email</span>
-        </a>
+        <div className="heroActions">
+          <Link href="/advisory" className="secondaryActionBtn">
+            <span>Fractional AI Advisory</span>
+            <ArrowUpRight size={15} strokeWidth={1.5} aria-hidden="true" />
+          </Link>
+          <a href={`mailto:${profileInfo.email}`} className="primaryActionBtn">
+            <Mail size={16} strokeWidth={1.5} aria-hidden="true" />
+            <span>Send me an email</span>
+          </a>
+        </div>
       </section>
     </div>
   );

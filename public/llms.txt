@@ -12,10 +12,12 @@
 ## Ventures and projects
 - [Techfusion Automata (Pty) Ltd](https://techfusion-ventures.xyz): AI, data engineering and digital transformation consultancy
 - [TechFusion Alchemy](https://techfusion-alchemy.xyz): AI and backend automation division
-- [Dubstrata](https://dubstrata.com) & [Dubstrata Paper Desk](https://paper.dubstrata.com): prediction-market intelligence and causal alt-data
+- [Dubstrata](https://dubstrata.com) (CIPC 2026/563173/07) & [Dubstrata Paper Desk](https://paper.dubstrata.com): prediction-market intelligence and causal alt-data
 - [Quantix](https://quantix-ai.app): plain-English market tracking and portfolio risk co-pilot
 - [Hyperstition](https://hyperstition.site): Reflexive attention & 5-bucket LMSR research protocol (testnet)
-- [Ventures](https://muzikhuzwayo.xyz/ventures), [Projects & Live Demos](https://muzikhuzwayo.xyz/projects), [Research & Working Papers](https://muzikhuzwayo.xyz/research), [Watch & Read](https://muzikhuzwayo.xyz/watch), and [About](https://muzikhuzwayo.xyz/about)
+- [Ventures](https://muzikhuzwayo.xyz/ventures), [Advisory](https://muzikhuzwayo.xyz/advisory), [Projects & Live Demos](https://muzikhuzwayo.xyz/projects), [Research & Working Papers](https://muzikhuzwayo.xyz/research), [Watch & Read](https://muzikhuzwayo.xyz/watch), and [About](https://muzikhuzwayo.xyz/about)
+- [Point-in-Time Causal Alt-Data & Zero-Lookahead Harnesses](https://muzikhuzwayo.xyz/research/point-in-time-causal-alt-data): Bitemporal effective_ts vs ingestion_ts architecture, Sybil HHI filtering, sequential Polymarket/Kalshi replay, and Cape Town open-source agent + quant stack
+- [Fractional AI Systems Advisory](https://muzikhuzwayo.xyz/advisory): Fixed-phase ZAR scoping, self-hosted n8n/Python workflow replacements for Zapier/Make, and AWS af-south-1 POPIA delivery via Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07, Level 1 B-BBEE EME)
 - [Simulacra UAT](https://muzikhuzwayo.xyz/simulacra-uat): Open-source persona-driven Playwright browser testing agents (https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester)
 - [5-Minute BTC Harness](https://muzikhuzwayo.xyz/dubstrata-btc-harness): Open-source zero-lookahead Polymarket & Kalshi replay harness
 - [SSRN Preprints 7377639 & 7539038](https://muzikhuzwayo.xyz/research): Working papers / preprints (not peer-reviewed) on causal knowledge graphs (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639) and Dubstrata Causal-FM (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038)

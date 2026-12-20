@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-pricing-v1.json",
-  "version": "2026-12-18",
+  "version": "2026-12-20",
   "provider": "Muzikayise Wiston Khuzwayo (via Techfusion Automata (Pty) Ltd)",
   "canonical_url": "https://muzikhuzwayo.xyz/ventures",
   "note": "muzikhuzwayo.xyz hosts free open-source tools and interactive demos. Commercial engineering, automation, and market-data mandates are contracted through Muzi Khuzwayo's operating entities.",
@@ -23,6 +23,7 @@
       "name": "Enterprise AI, Data Engineering & Public-Sector Advisory (Techfusion Ventures)",
       "contracting_entity": "Techfusion Automata (Pty) Ltd (Level 1 B-BBEE EME, 135% recognition)",
       "pricing_reference_url": "https://techfusion-ventures.xyz/pricing.json",
+      "advisory_url": "https://muzikhuzwayo.xyz/advisory",
       "booking_url": "https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
     },
     {

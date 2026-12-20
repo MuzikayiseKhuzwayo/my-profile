@@ -1,0 +1,207 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ArrowUpRight, Mail } from 'lucide-react';
+
+const PAGE_URL = 'https://muzikhuzwayo.xyz/advisory';
+
+export const metadata: Metadata = {
+  title: 'Fractional AI Systems Advisory, POPIA & Self-Hosted n8n Architecture | Muzi Khuzwayo',
+  description:
+    'Fixed-phase fractional AI systems engineering, deterministic Python/n8n workflow replacements for Zapier/Make, and AWS af-south-1 POPIA-aligned delivery via Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07, Level 1 B-BBEE EME).',
+  alternates: { canonical: '/advisory' },
+};
+
+const DELIVERY_PHASES = [
+  {
+    phase: 'Phase 1 · Enterprise Cognition Audit & Architecture Blueprint',
+    duration: '2–4 weeks',
+    commercialModel: 'Scoped per ToR / architecture brief via Techfusion Automata (Pty) Ltd',
+    deliverables: [
+      'Stack & data-readiness audit across existing Zapier/Make, ERP/CRM, and LLM touchpoints',
+      'POPIA Section 71 Human-in-the-Loop (HITL) and AWS af-south-1 / Azure South Africa North residency map',
+      'Deterministic failure-mode specification, evaluation harness design, and fixed implementation roadmap',
+    ],
+  },
+  {
+    phase: 'Phase 2 · Deterministic Python / Self-Hosted n8n & MCP Build',
+    duration: '6–10 weeks',
+    commercialModel:
+      'Fixed-scope build per ToR; zero per-seat SaaS tax on managed open-source stacks',
+    deliverables: [
+      'Self-hosted n8n + Python FastAPI microservices eliminating per-task Zapier/Make penalties',
+      'Explicit dead-letter queues, idempotency keys, and verifiable audit logs',
+      'Automated Playwright + LLM browser UAT gates (Simulacra UAT) prior to production cutover',
+    ],
+  },
+  {
+    phase: 'Phase 3 · Managed Eval CI/CD & 24/7 SRE Retainer',
+    duration: 'Ongoing monthly SLA',
+    commercialModel:
+      'R0 / seat software licence tax · 99.5%+ uptime SLA target (Sev 1: 1h, Sev 2: 4h, Sev 3: NBD)',
+    deliverables: [
+      'Continuous regression evaluation against drift and prompt/model updates',
+      'Incident response SLAs (Sev 1 critical: 1 hour; Sev 2 high: 4 hours; Sev 3 standard: NBD)',
+      'Full repository ownership and transparent pass-through cloud/API billing',
+    ],
+  },
+];
+
+const ADVISORY_FAQS = [
+  {
+    q: 'Why migrate South African workflows from Zapier or Make to self-hosted n8n and Python?',
+    a: 'Zapier and Make penalise scale with per-task pricing and route operational payloads through offshore multi-tenant SaaS webhooks. Self-hosted n8n paired with typed Python (FastAPI) workers runs on fixed infrastructure inside AWS Africa (Cape Town, af-south-1), Azure South Africa North, or client VPCs—eliminating per-task fees while enforcing dead-letter retries and POPIA data residency.',
+  },
+  {
+    q: 'How does Level 1 B-BBEE procurement work when engaging Muzi Khuzwayo?',
+    a: 'Commercial mandates are contracted through Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07), a 100% Black Youth-Owned Exempted Micro Enterprise (Level 1 Contributor, 135% preferential procurement recognition). For example, a ZAR 650,000 annual contract yields ZAR 877,500 in recognised B-BBEE spend (a ZAR 227,500 preferential surplus).',
+  },
+  {
+    q: 'How are fixed-scope AI architecture sprints scoped and priced in South Africa?',
+    a: 'Every engagement begins with a free 30-minute executive scoping session (ZAR 0), followed by a written Terms of Reference (ToR) mapping Phase 1 (2–4 weeks audit/blueprint), Phase 2 (6–10 weeks deterministic build), and optional Phase 3 managed SRE (R0 per-seat licence tax, 99.5%+ uptime target). Direct public ROI modelling is available at https://techfusion-ventures.xyz/calculator.',
+  },
+  {
+    q: 'How do you verify AI agents before production release?',
+    a: 'Every agentic or web-facing workflow is gated by repeatable evaluation harnesses—including Simulacra UAT (open-source persona-driven Playwright browser evaluation) and zero-lookahead replay checks—so edge-case friction and schema violations are caught before users see them.',
+  },
+];
+
+const advisoryJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${PAGE_URL}#service`,
+      url: PAGE_URL,
+      name: 'Fractional AI Systems Architecture & POPIA Automation Advisory',
+      provider: { '@id': 'https://techfusion-ventures.xyz/#organization' },
+      areaServed: { '@type': 'Country', name: 'South Africa' },
+      serviceType: [
+        'Fractional AI Systems Architecture',
+        'Self-Hosted n8n & Python Workflow Migration',
+        'POPIA-Aligned Enterprise AI Agents',
+        'Playwright LLM Evaluation Harnesses',
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${PAGE_URL}#faq`,
+      mainEntity: ADVISORY_FAQS.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+  ],
+};
+
+export default function AdvisoryPage() {
+  return (
+    <div className="pageStack">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(advisoryJsonLd) }}
+      />
+
+      <header className="heroHeader">
+        <p className="sectionMeta">Techfusion Automata (Pty) Ltd · CIPC 2026/399837/07</p>
+        <h1 className="pageTitle">Fractional AI Systems Advisory</h1>
+        <p className="pageLead">
+          Deterministic Python, self-hosted n8n, and POPIA-aligned enterprise agents delivered from
+          Cape Town through Techfusion Automata (Pty) Ltd (CIPC 2026/399837/07 · Level 1 B-BBEE
+          100% Black Youth-Owned EME · 135% procurement recognition · Microsoft Verified Partner
+          7188030).
+        </p>
+      </header>
+
+      <section className="pageSection" aria-labelledby="delivery-phases-heading">
+        <div className="sectionHeaderBar">
+          <div>
+            <h2 id="delivery-phases-heading" className="sectionTitle">
+              Fixed-Phase Delivery &amp; Commercial Terms
+            </h2>
+            <p className="sectionSub">
+              Scoped per written Terms of Reference with zero per-seat SaaS tax on managed
+              open-source stacks.
+            </p>
+          </div>
+          <Link href="/ventures" className="textLinkBtn">
+            <span>Ventures &amp; Credentials</span>
+            <ArrowUpRight size={14} strokeWidth={1.5} aria-hidden="true" />
+          </Link>
+        </div>
+
+        <div className="ventureDetailList">
+          {DELIVERY_PHASES.map((item) => (
+            <article key={item.phase} className="ventureDetailCard">
+              <div className="ventureDetailHeader">
+                <div>
+                  <h3 className="ventureDetailTitle">{item.phase}</h3>
+                  <p className="ventureDetailTagline">
+                    Duration: {item.duration} · {item.commercialModel}
+                  </p>
+                </div>
+              </div>
+              <ul className="cleanBulletList">
+                {item.deliverables.map((d) => (
+                  <li key={d} className="cleanBulletRow">
+                    <span className="bulletDot" aria-hidden="true" />
+                    <span>{d}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="storyProse" aria-labelledby="advisory-faq-heading">
+        <h2 id="advisory-faq-heading" className="storyHeading">
+          Procurement, Residency &amp; Architecture FAQs
+        </h2>
+        {ADVISORY_FAQS.map((item) => (
+          <div key={item.q}>
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section className="calloutCard">
+        <div>
+          <h2 className="calloutTitle">Scope an architecture sprint or Zapier-to-n8n migration</h2>
+          <p className="calloutBody">
+            Book a 30-minute executive scoping session (ZAR 0), model 135% B-BBEE spend on the
+            Techfusion calculator, or inspect open-source evaluation tools directly.
+          </p>
+        </div>
+        <div className="heroActions">
+          <a
+            href="https://calendly.com/muzikhuzwayo-techfusion-ventures/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="primaryActionBtn"
+          >
+            <span>Book 30-min scoping (ZAR 0)</span>
+            <ArrowUpRight size={15} strokeWidth={1.5} aria-hidden="true" />
+          </a>
+          <a
+            href="https://techfusion-ventures.xyz/calculator"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="secondaryActionBtn"
+          >
+            <span>B-BBEE ROI Calculator</span>
+            <ArrowUpRight size={15} strokeWidth={1.5} aria-hidden="true" />
+          </a>
+          <Link href="/simulacra-uat" className="secondaryActionBtn">
+            <span>Simulacra UAT</span>
+          </Link>
+          <a href="mailto:muzikhuzwayo@techfusion-ventures.xyz" className="secondaryActionBtn">
+            <Mail size={16} strokeWidth={1.5} aria-hidden="true" />
+            <span>Email Muzi</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  );
+}

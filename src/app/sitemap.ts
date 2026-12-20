@@ -5,9 +5,11 @@ const BASE_URL = "https://muzikhuzwayo.xyz";
 const ROUTES: { path: string; priority: number; lastModified: string }[] = [
   { path: "", priority: 1, lastModified: "2026-12-03" },
   { path: "/about", priority: 0.9, lastModified: "2026-12-03" },
-  { path: "/research", priority: 0.85, lastModified: "2026-12-03" },
+  { path: "/research", priority: 0.85, lastModified: "2026-12-20" },
+  { path: "/research/point-in-time-causal-alt-data", priority: 0.8, lastModified: "2026-12-20" },
+  { path: "/advisory", priority: 0.8, lastModified: "2026-12-20" },
   { path: "/projects", priority: 0.8, lastModified: "2026-11-29" },
-  { path: "/ventures", priority: 0.8, lastModified: "2026-12-03" },
+  { path: "/ventures", priority: 0.8, lastModified: "2026-12-20" },
   { path: "/watch", priority: 0.7, lastModified: "2026-11-27" },
   { path: "/simulacra-uat", priority: 0.7, lastModified: "2026-11-29" },
   { path: "/dubstrata-btc-harness", priority: 0.7, lastModified: "2026-11-29" },
