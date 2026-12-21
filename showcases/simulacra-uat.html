@@ -1585,6 +1585,28 @@ DEFAULT_VIEWPORT_HEIGHT=800</code>
       </div>
     </section>
 
+    <!-- Architecture & Benchmark Spec -->
+    <section id="architecture-spec" class="container" aria-labelledby="simulacra-spec-heading" style="margin-bottom: 80px;">
+      <div class="rpg-box-dark" style="padding: 32px;">
+        <span class="font-retro" style="font-size: 0.65rem; color: #facc15; display: block; margin-bottom: 10px;">ARCHITECTURE &amp; BENCHMARK SPEC</span>
+        <h2 id="simulacra-spec-heading" class="font-retro" style="font-size: 1.15rem; line-height: 1.5; margin-bottom: 18px; color: #ffffff;">
+          How Simulacra UAT Compares to Browser-Use, Stagehand &amp; Playwright MCP
+        </h2>
+        <p style="color: #cbd5e1; font-size: 0.98rem; line-height: 1.7; margin-bottom: 18px;">
+          <strong>Simulacra UAT</strong> (open-source at
+          <a href="https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester" target="_blank" rel="noopener noreferrer" style="color: #60a5fa; text-decoration: underline;">
+            github.com/MuzikayiseKhuzwayo/simulacra-uat-tester
+          </a>) layers deterministic psychological persona profiles and System Usability Scale (SUS) telemetry directly over
+          <strong>Playwright</strong> and <strong>Chrome DevTools Protocol (CDP) / Accessibility Tree snapshots</strong>.
+        </p>
+        <ul style="list-style: disc; padding-left: 22px; color: #cbd5e1; font-size: 0.95rem; line-height: 1.75; display: flex; flex-direction: column; gap: 10px;">
+          <li><strong style="color: #facc15;">Semantic &amp; Accessibility-Tree Observation:</strong> Navigates web apps via structured accessibility trees and visual state rather than brittle CSS/XPath selectors.</li>
+          <li><strong style="color: #facc15;">Explicit Persona Injection &amp; Frustration Budgets:</strong> Simulates distinct user archetypes (impatient buyer, novice user, adversarial QA) with bounded step budgets, rage-click detection, and path-divergence logging.</li>
+          <li><strong style="color: #facc15;">Local &amp; Enterprise LLM Support:</strong> Supports cloud LLM endpoints or private self-hosted models (e.g., Ollama) for POPIA-sensitive staging environments, exporting structured JSON/Markdown UX friction reports.</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="container faq-section">
       <div style="text-align: center; margin-bottom: 24px;">

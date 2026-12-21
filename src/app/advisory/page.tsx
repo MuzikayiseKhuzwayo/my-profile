@@ -18,7 +18,7 @@ const DELIVERY_PHASES = [
     commercialModel: 'Scoped per ToR / architecture brief via Techfusion Automata (Pty) Ltd',
     deliverables: [
       'Stack & data-readiness audit across existing Zapier/Make, ERP/CRM, and LLM touchpoints',
-      'POPIA Section 71 Human-in-the-Loop (HITL) and AWS af-south-1 / Azure South Africa North residency map',
+      'POPIA Section 71 Human-in-the-Loop (HITL), FAIS/FICA/CIPC compliance workflows, zero-retention no-train API tiers, and AWS af-south-1 / Azure South Africa North residency map',
       'Deterministic failure-mode specification, evaluation harness design, and fixed implementation roadmap',
     ],
   },
@@ -62,6 +62,10 @@ const ADVISORY_FAQS = [
   {
     q: 'How do you verify AI agents before production release?',
     a: 'Every agentic or web-facing workflow is gated by repeatable evaluation harnesses—including Simulacra UAT (open-source persona-driven Playwright browser evaluation) and zero-lookahead replay checks—so edge-case friction and schema violations are caught before users see them.',
+  },
+  {
+    q: 'What South African compliance workflows and no-train POPIA guarantees are included?',
+    a: 'Enterprise agent builds support FAIS Record-of-Advice checks, FICA document-pack verification, and CIPC/procurement data validation inside AWS af-south-1 (Cape Town) or Azure South Africa North VPCs. Commercial inference runs strictly on zero-retention, no-train enterprise API tiers or client-hosted models with POPIA Section 71 Human-in-the-Loop (HITL) approval gates and immutable audit trails.',
   },
 ];
 

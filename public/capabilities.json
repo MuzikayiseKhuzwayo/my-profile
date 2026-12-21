@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-capabilities-v1.json",
-  "version": "2026-12-18",
+  "version": "2026-12-21",
   "provider": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/projects",
   "domains": [
@@ -13,7 +13,7 @@
           "name": "Simulacra UAT",
           "demo_url": "https://muzikhuzwayo.xyz/simulacra-uat",
           "repo_url": "https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester",
-          "stack": ["Python", "Playwright", "Agent Loops", "UX Scoring"]
+          "stack": ["Python", "Playwright", "Accessibility Tree", "Persona Injection", "SUS Scoring", "Ollama / Local LLM"]
         },
         {
           "name": "Strata",

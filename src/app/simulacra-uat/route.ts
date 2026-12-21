@@ -6,7 +6,7 @@ export async function GET() {
     slug: "simulacra-uat",
     name: "Simulacra UAT",
     description:
-      "Persona-driven Playwright browser testing agents built by Muzi Khuzwayo to explore web apps, surface UX friction, and score usability before release.",
+      "Open-source persona-driven Playwright browser testing agent built by Muzi Khuzwayo using CDP Accessibility Tree snapshots, frustration budgets, optional Ollama/local LLM privacy, and System Usability Scale (SUS) telemetry.",
     applicationCategory: "DeveloperApplication",
     codeRepository: "https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester",
   });
