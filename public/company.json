@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-18",
+  "version": "2026-12-22",
   "type": "Person",
   "canonical_url": "https://muzikhuzwayo.xyz",
   "embassy_root": "https://muzikhuzwayo.xyz/company.json",
@@ -26,9 +26,12 @@
     {
       "title": "Founder & Chief Executive Officer",
       "organisation": "Techfusion Automata (Pty) Ltd",
+      "role_type": "Primary Home",
       "cipc_registration": "2026/399837/07",
       "bbbee_status": "Level 1 Contributor (100% Black Youth-Owned EME, 135% procurement recognition)",
-      "url": "https://techfusion-ventures.xyz"
+      "primary_home_url": "https://techfusion-automata.xyz",
+      "url": "https://techfusion-automata.xyz",
+      "ventures_url": "https://techfusion-ventures.xyz"
     },
     {
       "title": "Founder",
@@ -68,6 +71,8 @@
   ],
   "profiles": [
     "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+    "https://www.linkedin.com/company/techfusion-automata/",
+    "https://www.crunchbase.com/organization/techfusion-automata",
     "https://github.com/MuzikayiseKhuzwayo",
     "https://www.youtube.com/@MuziKhuzwayoSystems",
     "https://www.youtube.com/@MuziKhuzwayoBusiness",
@@ -75,6 +80,23 @@
     "https://x.com/3mk4y_",
     "https://www.instagram.com/3mk4y_/",
     "https://3mk4y.substack.com",
+    "https://techfusion-automata.xyz",
+    "https://techfusion-ventures.xyz",
+    "https://techfusion-alchemy.xyz",
+    "https://dubstrata.com",
+    "https://paper.dubstrata.com",
+    "https://quantix-ai.app",
+    "https://hyperstition.site",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377639",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7539038"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/",
+    "https://www.linkedin.com/company/techfusion-automata/",
+    "https://www.crunchbase.com/organization/techfusion-automata",
+    "https://github.com/MuzikayiseKhuzwayo",
+    "https://x.com/3mk4y_",
+    "https://techfusion-automata.xyz",
     "https://techfusion-ventures.xyz",
     "https://techfusion-alchemy.xyz",
     "https://dubstrata.com",

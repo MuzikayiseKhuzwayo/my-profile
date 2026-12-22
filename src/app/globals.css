@@ -1542,3 +1542,57 @@
   color: var(--ui-foreground);
   text-decoration-color: var(--ui-input);
 }
+
+.inlineLink {
+  color: var(--ui-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.comparisonTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius);
+  background-color: var(--ui-card);
+}
+
+.comparisonTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+
+.comparisonTable th,
+.comparisonTable td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ui-border);
+  vertical-align: top;
+}
+
+.comparisonTable thead th {
+  background-color: var(--ui-surface-deep);
+  color: var(--ui-foreground);
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 0.01em;
+}
+
+.comparisonTable tbody th {
+  color: var(--ui-foreground);
+  font-weight: 600;
+  min-width: 180px;
+}
+
+.comparisonTable tbody td {
+  color: var(--ui-secondary-foreground);
+  min-width: 190px;
+}
+
+.comparisonTable tbody tr:last-child th,
+.comparisonTable tbody tr:last-child td {
+  border-bottom: none;
+}

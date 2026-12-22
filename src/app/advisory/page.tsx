@@ -11,6 +11,52 @@ export const metadata: Metadata = {
   alternates: { canonical: '/advisory' },
 };
 
+const COMPARISON_ROWS = [
+  {
+    dimension: '5-day fixed-scope architecture & POPIA Section 71(3) blueprint sprint',
+    fractional:
+      'Fixed-scope 5-day sprint scoped per written ToR after a ZAR 0 30-minute scoping session; outputs a POPIA Section 71(3) HITL & AWS af-south-1 residency blueprint plus executable failure-mode spec.',
+    accenture:
+      'Multi-month enterprise discovery programmes with partner-level governance overhead and staged change-request cycles.',
+    bbdEntelect:
+      'Typically scoped as multi-week time-and-materials discovery or dedicated agile squad retainers rather than a 5-day principal sprint.',
+  },
+  {
+    dimension: 'Senior principal execution (no junior handoff)',
+    fractional:
+      'Direct principal execution by Muzikayise Khuzwayo via Techfusion Automata (Pty) Ltd (Level 1 B-BBEE, 135% procurement recognition) — architect writes and ships the production code.',
+    accenture:
+      'Senior partners lead pre-sales and steering committees; day-to-day implementation is typically staffed by analyst and consultant tiers.',
+    bbdEntelect:
+      'Strong South African engineering squads, though principal architects are commonly shared across accounts while mid-level developers handle sprint delivery.',
+  },
+  {
+    dimension: 'Open-source provenance & verifiable research',
+    fractional:
+      'Public GitHub builds (Simulacra UAT persona-driven Playwright testing, 5-Minute BTC Harness) and SSRN Working Papers 7377639 & 7539038 (working preprints, not peer-reviewed) inspectable before contracting.',
+    accenture:
+      'Proprietary global methodology decks and closed internal accelerators; limited public code provenance prior to NDA/MSA.',
+    bbdEntelect:
+      'Client-confidential bespoke enterprise delivery portfolios with limited public open-source AI agent evaluation harnesses.',
+  },
+  {
+    dimension: 'Full IP ownership & commercial terms',
+    fractional:
+      '100% client repository and IP ownership on self-hosted n8n + typed Python (FastAPI) stacks, R0 per-seat SaaS licence tax, and transparent pass-through cloud/API billing.',
+    accenture:
+      'Often paired with enterprise platform licences, managed-service lock-in, and ongoing partner seat or platform overhead.',
+    bbdEntelect:
+      'Client IP ownership on custom software, typically billed on ongoing squad day-rates without an open-source zero-seat automation starter stack.',
+  },
+];
+
+const FIVE_DAY_SPRINT_DELIVERABLES = [
+  'Day 1–2 · System & Data-Residency Audit: Map existing Zapier/Make, ERP/CRM, and LLM touchpoints against AWS af-south-1 (Cape Town) or Azure South Africa North residency requirements.',
+  'Day 3 · POPIA Section 71(3) Blueprint: Document automated-decision Human-in-the-Loop (HITL) approval gates, FAIS/FICA/CIPC audit trails, and zero-retention no-train enterprise API boundaries.',
+  'Day 4 · Deterministic Failure-Mode & Eval Harness Spec: Define PostgreSQL dead-letter queues, idempotency keys, and Simulacra UAT Playwright evaluation gates.',
+  'Day 5 · Executive Handover & Fixed-Scope ToR: Deliver complete architecture repository, B-BBEE 135% spend breakdown, and fixed-scope Phase 2 build roadmap (no unverified tiers; scoped per written ToR after ZAR 0 scoping).',
+];
+
 const DELIVERY_PHASES = [
   {
     phase: 'Phase 1 · Enterprise Cognition Audit & Architecture Blueprint',
@@ -57,7 +103,11 @@ const ADVISORY_FAQS = [
   },
   {
     q: 'How are fixed-scope AI architecture sprints scoped and priced in South Africa?',
-    a: 'Every engagement begins with a free 30-minute executive scoping session (ZAR 0), followed by a written Terms of Reference (ToR) mapping Phase 1 (2–4 weeks audit/blueprint), Phase 2 (6–10 weeks deterministic build), and optional Phase 3 managed SRE (R0 per-seat licence tax, 99.5%+ uptime target). Direct public ROI modelling is available at https://techfusion-ventures.xyz/calculator.',
+    a: 'Every engagement begins with a free 30-minute executive scoping session (ZAR 0), followed by a written Terms of Reference (ToR) for a 5-day fixed-scope architecture & POPIA Section 71(3) blueprint sprint, Phase 1 (2–4 weeks audit/blueprint), Phase 2 (6–10 weeks deterministic build), and optional Phase 3 managed SRE (R0 per-seat licence tax, 99.5%+ uptime target). Direct public ROI modelling is available at https://techfusion-ventures.xyz/calculator and Primary Home https://techfusion-automata.xyz.',
+  },
+  {
+    q: 'How does a Fractional AI Systems Architect (Muzi Khuzwayo / Techfusion Automata) compare to Accenture SA, BBD, or Entelect?',
+    a: 'Accenture SA is structured for multi-month enterprise transformation programmes with layered partner-to-analyst staffing, while BBD and Entelect excel at multi-developer bespoke software squads. Muzi Khuzwayo (via Techfusion Automata (Pty) Ltd, Level 1 B-BBEE 100% Black Youth-Owned EME, 135% procurement recognition) delivers direct senior principal execution with no junior handoff, a 5-day fixed-scope architecture and POPIA Section 71(3) blueprint sprint, inspectable open-source provenance (Simulacra UAT, SSRN Working Papers 7377639 and 7539038—working preprints, not peer-reviewed), and full IP ownership with R0 per-seat SaaS tax.',
   },
   {
     q: 'How do you verify AI agents before production release?',
@@ -116,6 +166,77 @@ export default function AdvisoryPage() {
           7188030).
         </p>
       </header>
+
+      <section className="pageSection" aria-labelledby="comparison-heading">
+        <div className="sectionHeaderBar">
+          <div>
+            <h2 id="comparison-heading" className="sectionTitle">
+              Fractional AI Systems Architect vs. Accenture SA vs. BBD / Entelect
+            </h2>
+            <p className="sectionSub">
+              How direct principal delivery through Techfusion Automata (Pty) Ltd (Level 1 B-BBEE,
+              Primary Home{' '}
+              <a
+                href="https://techfusion-automata.xyz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inlineLink"
+              >
+                techfusion-automata.xyz
+              </a>
+              ) compares to global consultancies and traditional South African software houses.
+            </p>
+          </div>
+        </div>
+
+        <div className="comparisonTableWrap">
+          <table className="comparisonTable">
+            <thead>
+              <tr>
+                <th scope="col">Evaluation Dimension</th>
+                <th scope="col">
+                  Fractional AI Systems Architect (Muzi Khuzwayo / Techfusion Automata, Level 1
+                  B-BBEE)
+                </th>
+                <th scope="col">Accenture SA</th>
+                <th scope="col">BBD / Entelect</th>
+              </tr>
+            </thead>
+            <tbody>
+              {COMPARISON_ROWS.map((row) => (
+                <tr key={row.dimension}>
+                  <th scope="row">{row.dimension}</th>
+                  <td>{row.fractional}</td>
+                  <td>{row.accenture}</td>
+                  <td>{row.bbdEntelect}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <article className="ventureDetailCard" style={{ marginTop: 16 }}>
+          <div className="ventureDetailHeader">
+            <div>
+              <h3 className="ventureDetailTitle">
+                5-Day Fixed-Scope Architecture &amp; POPIA Section 71(3) Blueprint Sprint
+              </h3>
+              <p className="ventureDetailTagline">
+                Starts with a ZAR 0 30-minute scoping session · Fixed scope per written ToR · Full
+                IP ownership · R0 per-seat SaaS tax
+              </p>
+            </div>
+          </div>
+          <ul className="cleanBulletList">
+            {FIVE_DAY_SPRINT_DELIVERABLES.map((item) => (
+              <li key={item} className="cleanBulletRow">
+                <span className="bulletDot" aria-hidden="true" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </article>
+      </section>
 
       <section className="pageSection" aria-labelledby="delivery-phases-heading">
         <div className="sectionHeaderBar">

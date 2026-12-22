@@ -117,6 +117,8 @@ const entityGraphJsonLd = {
       ],
       sameAs: [
         'https://www.linkedin.com/in/muzikayise-khuzwayo-121b43171/',
+        'https://www.linkedin.com/company/techfusion-automata/',
+        'https://www.crunchbase.com/organization/techfusion-automata',
         'https://github.com/MuzikayiseKhuzwayo',
         'https://www.youtube.com/@MuziKhuzwayoSystems',
         'https://www.youtube.com/@MuziKhuzwayoBusiness',
@@ -124,6 +126,7 @@ const entityGraphJsonLd = {
         'https://x.com/3mk4y_',
         'https://www.instagram.com/3mk4y_/',
         'https://3mk4y.substack.com',
+        'https://techfusion-automata.xyz',
         'https://techfusion-ventures.xyz',
         'https://techfusion-alchemy.xyz',
         'https://dubstrata.com',
@@ -138,7 +141,13 @@ const entityGraphJsonLd = {
       '@type': 'Organization',
       '@id': 'https://techfusion-ventures.xyz/#organization',
       name: 'Techfusion Automata (Pty) Ltd',
-      url: 'https://techfusion-ventures.xyz',
+      url: 'https://techfusion-automata.xyz',
+      sameAs: [
+        'https://techfusion-automata.xyz',
+        'https://techfusion-ventures.xyz',
+        'https://www.linkedin.com/company/techfusion-automata/',
+        'https://www.crunchbase.com/organization/techfusion-automata',
+      ],
       identifier: {
         '@type': 'PropertyValue',
         propertyID: 'CIPC Registration Number',
