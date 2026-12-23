@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-faq-v1.json",
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "entity": "Muzikayise Wiston Khuzwayo (Muzi Khuzwayo)",
   "canonical_url": "https://muzikhuzwayo.xyz/about",
   "faqs": [
@@ -46,7 +46,7 @@
     {
       "id": "simulacra-uat-playwright-persona-agent",
       "question": "What is Simulacra UAT and how does it handle persona-driven Playwright browser testing for LLM web apps?",
-      "answer": "Simulacra UAT is an open-source persona-driven Playwright evaluation framework by Muzikayise Khuzwayo (https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester, live showcase at https://muzikhuzwayo.xyz/simulacra-uat). It drives Playwright via accessibility-tree snapshots, enforces psychological persona traits and frustration budgets, supports private/local LLMs (such as Ollama) for POPIA-sensitive apps, and emits rage-click, path-divergence, and System Usability Scale (SUS) audit reports."
+      "answer": "Simulacra UAT is an open-source persona-driven Playwright evaluation framework by Muzikayise Khuzwayo (https://github.com/MuzikayiseKhuzwayo/simulacra-uat-tester, technical comparison at https://muzikhuzwayo.xyz/projects/simulacra-uat, live showcase at https://muzikhuzwayo.xyz/simulacra-uat). It drives Playwright via accessibility-tree snapshots, enforces psychological persona traits and frustration budgets, checks painted contrast and CLS, supports private/local LLMs (such as Ollama) for POPIA-sensitive apps, and emits deterministic Playwright assertions alongside rage-click, path-divergence, and System Usability Scale (SUS) audit reports."
     },
     {
       "id": "bbbee-level1-fais-fica-popia-agents",

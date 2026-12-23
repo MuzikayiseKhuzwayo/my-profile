@@ -318,7 +318,7 @@ export default function AdvisoryPage() {
             <span>B-BBEE ROI Calculator</span>
             <ArrowUpRight size={15} strokeWidth={1.5} aria-hidden="true" />
           </a>
-          <Link href="/simulacra-uat" className="secondaryActionBtn">
+          <Link href="/projects/simulacra-uat" className="secondaryActionBtn">
             <span>Simulacra UAT</span>
           </Link>
           <a href="mailto:muzikhuzwayo@techfusion-ventures.xyz" className="secondaryActionBtn">

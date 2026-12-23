@@ -86,12 +86,22 @@ const entityGraphJsonLd = {
           addressCountry: 'ZA',
         },
       },
+      workLocation: {
+        '@type': 'Place',
+        name: 'Cape Town, South Africa',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Cape Town',
+          addressRegion: 'Western Cape',
+          addressCountry: 'ZA',
+        },
+      },
       alumniOf: {
         '@type': 'CollegeOrUniversity',
         name: 'University of Cape Town',
         url: 'https://www.uct.ac.za',
       },
-      jobTitle: 'Founder & Chief Executive Officer',
+      jobTitle: 'Fractional Principal AI Systems Architect & Founder',
       worksFor: { '@id': 'https://techfusion-ventures.xyz/#organization' },
       founder: [
         { '@id': 'https://techfusion-ventures.xyz/#organization' },
@@ -100,6 +110,11 @@ const entityGraphJsonLd = {
         { '@id': 'https://hyperstition.site/#organization' },
       ],
       knowsAbout: [
+        'Agentic AI Orchestration',
+        'Deterministic MCP Gateways',
+        'POPIA Section 71 HITL',
+        'Playwright Persona UAT',
+        'Bi-Temporal Causal Alt-Data',
         'AI Agents',
         'Workflow Automation',
         'B2B Workflow Automation',

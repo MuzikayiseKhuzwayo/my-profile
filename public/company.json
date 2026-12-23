@@ -1,11 +1,12 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "type": "Person",
   "canonical_url": "https://muzikhuzwayo.xyz",
   "embassy_root": "https://muzikhuzwayo.xyz/company.json",
   "name": "Muzikayise Wiston Khuzwayo",
   "alternate_name": "Muzi Khuzwayo",
+  "job_title": "Fractional Principal AI Systems Architect & Founder",
   "handle": "@3mk4y_",
   "disambiguating_description": "South African AI systems engineer, quantitative developer, and founder of Techfusion Automata (Pty) Ltd, Dubstrata, TechFusion Alchemy, Quantix, and Hyperstition in Cape Town (distinct from South African advertising executive and author Muzi Kuzwayo).",
   "location": {
