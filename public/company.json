@@ -1,6 +1,6 @@
 {
   "$schema": "https://muzikhuzwayo.xyz/schemas/digital-embassy-company-v1.json",
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "type": "Person",
   "canonical_url": "https://muzikhuzwayo.xyz",
   "embassy_root": "https://muzikhuzwayo.xyz/company.json",

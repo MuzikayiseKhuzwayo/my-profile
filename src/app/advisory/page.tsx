@@ -57,6 +57,33 @@ const FIVE_DAY_SPRINT_DELIVERABLES = [
   'Day 5 · Executive Handover & Fixed-Scope ToR: Deliver complete architecture repository, B-BBEE 135% spend breakdown, and fixed-scope Phase 2 build roadmap (no unverified tiers; scoped per written ToR after ZAR 0 scoping).',
 ];
 
+const SA_MARKET_SPRINT_BENCHMARKS = [
+  {
+    engagement: 'Diagnostic & Architecture Readiness Sprint',
+    saMarketRange: 'R35,000 – R45,000 (10 working days)',
+    muziApproach:
+      'Starts with a ZAR 0 30-min scoping session, followed by a fixed-scope 5-day architecture & POPIA Section 71(3) blueprint sprint scoped per written ToR.',
+  },
+  {
+    engagement: 'Single-Workflow Production Automation Build',
+    saMarketRange: 'R15,000 – R70,000',
+    muziApproach:
+      'Self-hosted n8n + typed Python (FastAPI) with PostgreSQL DLQ, Pydantic v2 validation, and direct Xero/Sage/WhatsApp hooks — 100% client IP ownership.',
+  },
+  {
+    engagement: 'Departmental Multi-Workflow Programme',
+    saMarketRange: 'R50,000 – R180,000+',
+    muziApproach:
+      'Fixed-phase Phase 2 build (6–10 weeks) gated by Simulacra UAT Playwright regression checks and 135% Level 1 B-BBEE procurement recognition.',
+  },
+  {
+    engagement: 'Fractional Principal AI Architect Retainer',
+    saMarketRange: 'R35,000 – R90,000+/month',
+    muziApproach:
+      'Direct principal execution (no junior handoff) with R0 per-seat SaaS licence tax, pass-through cloud/API billing, and 99.5%+ SRE SLA target.',
+  },
+];
+
 const DELIVERY_PHASES = [
   {
     phase: 'Phase 1 · Enterprise Cognition Audit & Architecture Blueprint',
@@ -236,6 +263,45 @@ export default function AdvisoryPage() {
             ))}
           </ul>
         </article>
+      </section>
+
+      <section
+        id="sa-sprint-cost-benchmarks"
+        className="pageSection"
+        aria-labelledby="sa-cost-benchmarks-heading"
+      >
+        <div className="sectionHeaderBar">
+          <div>
+            <h2 id="sa-cost-benchmarks-heading" className="sectionTitle">
+              South African AI Sprint &amp; Fractional Architecture Cost Benchmarks
+            </h2>
+            <p className="sectionSub">
+              How typical South African market brackets compare to fixed-scope principal delivery
+              via Techfusion Automata (Pty) Ltd (Level 1 B-BBEE, 135% procurement recognition).
+            </p>
+          </div>
+        </div>
+
+        <div className="comparisonTableWrap">
+          <table className="comparisonTable">
+            <thead>
+              <tr>
+                <th scope="col">Engagement Type</th>
+                <th scope="col">Typical SA Market Range</th>
+                <th scope="col">Muzi Khuzwayo / Techfusion Automata Approach</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SA_MARKET_SPRINT_BENCHMARKS.map((row) => (
+                <tr key={row.engagement}>
+                  <th scope="row">{row.engagement}</th>
+                  <td style={{ fontVariantNumeric: 'tabular-nums' }}>{row.saMarketRange}</td>
+                  <td>{row.muziApproach}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section className="pageSection" aria-labelledby="delivery-phases-heading">
